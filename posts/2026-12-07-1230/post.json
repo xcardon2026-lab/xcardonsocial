@@ -1,0 +1,13 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "BARBEARIAS", "title": "23h, barbearia fechada. **O cliente quer horário.**", "subtitle": "Veja o que acontece quando o XCardon está no seu WhatsApp."},
+    {"type": "conversa", "title": "Agendado **enquanto você dorme**", "messages": [
+      {"from": "cliente", "text": "Boa noite! Tem horário amanhã pra corte e barba?"},
+      {"from": "xcardon", "text": "Boa noite! Tenho amanhã às 10h, 14h30 ou 17h. Qual fica melhor?"},
+      {"from": "cliente", "text": "14h30. Meu nome é Rafael"},
+      {"from": "xcardon", "text": "Pronto, Rafael! Corte e barba amanhã às 14h30. Até lá!"}
+    ]},
+    {"type": "lista", "title": "O que o XCardon **fez sozinho**", "items": ["Respondeu em segundos, fora do expediente", "Ofereceu só horários livres da agenda", "Coletou nome, serviço e dia", "Evitou marcar dois clientes no mesmo horário"]},
+    {"type": "cta", "title": "Você acorda com a **agenda preenchida**", "body": "Atendimento 24h no seu WhatsApp. Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
