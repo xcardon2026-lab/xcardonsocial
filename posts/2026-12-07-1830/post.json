@@ -1,0 +1,7 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "BARBEARIAS", "title": "\"E se a IA falar besteira **pro meu cliente**?\"", "subtitle": "A dúvida mais justa de quem pensa em colocar um atendente virtual no WhatsApp."},
+    {"type": "lista", "title": "Como o XCardon **evita isso**", "items": ["Responde só com os preços, horários e serviços que você cadastrou", "Não inventa preço nem serviço", "Assunto novo que ele não sabe? Passa para você", "Reclamação ou pedido de desconto vão para a equipe, com resumo da conversa"]},
+    {"type": "cta", "title": "Você continua **no controle**", "body": "Liga e desliga o atendente pelo painel quando quiser. Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
