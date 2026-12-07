@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "BARBEARIAS", "title": "Tesoura numa mão, **celular na outra**?", "subtitle": "Parar o corte pra responder WhatsApp atrasa a agenda e irrita quem está na cadeira."},
+    {"type": "texto", "title": "O dilema de **todo barbeiro**", "body": "O celular vibra no meio do degradê.\n\nSe você para, o cliente da cadeira espera.\n\nSe não para, quem mandou mensagem pode marcar em outro lugar."},
+    {"type": "lista", "title": "O que chega **enquanto você corta**", "items": ["\"Quanto tá o corte + barba?\"", "\"Tem horário hoje à tarde?\"", "\"Qual o endereço?\"", "\"Aceita cartão?\""]},
+    {"type": "lista", "title": "Com o XCardon no **seu WhatsApp**", "items": ["Responde em menos de 10 segundos, 24h", "Usa só os preços e serviços que você cadastrou", "Agenda oferecendo só horários livres", "Passa pra você quando o assunto pede"]},
+    {"type": "cta", "title": "Seu WhatsApp atendendo **sem você largar a tesoura**", "body": "Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
