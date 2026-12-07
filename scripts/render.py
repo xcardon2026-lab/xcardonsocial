@@ -116,7 +116,7 @@ li b {{ flex:none; width:68px; height:68px; border-radius:10px; background:{C['a
 .px {{ display:grid; grid-template-columns:repeat(7,7px); grid-template-rows:repeat(7,7px); gap:2px; }}
 .px i {{ background:{C['acento']}; display:block; }}
 .wordmark {{ font-family:P; font-weight:700; font-size:30px; letter-spacing:5px; }}
-.logo-img {{ height:56px; }}
+.logo-img {{ height:52px; }}
 .site {{ font-size:26px; color:{C['texto2']}; }}
 .count {{ font-family:P; font-weight:500; font-size:24px; color:{C['texto2']}; }}
 """
