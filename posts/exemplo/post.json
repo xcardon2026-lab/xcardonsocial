@@ -1,0 +1,13 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "BARBEARIAS", "title": "Quantos clientes sua barbearia **perdeu ontem** às 23h?", "subtitle": "Quem manda mensagem e não recebe resposta marca com o concorrente."},
+    {"type": "conversa", "title": "Enquanto você dorme, o **XCardon agenda**", "messages": [
+      {"from": "cliente", "text": "Boa noite! Tem horário amanhã pra corte e barba?"},
+      {"from": "xcardon", "text": "Boa noite! Tenho 10h, 14h30 e 17h. Qual fica melhor?"},
+      {"from": "cliente", "text": "14h30"},
+      {"from": "xcardon", "text": "Fechado! Corte + barba amanhã às 14h30. Te espero ✂️"}
+    ]},
+    {"type": "lista", "title": "O que ele faz **sozinho**", "items": ["Responde em segundos, 24 horas", "Oferece só os horários livres", "Remarca e cancela sem bagunçar a agenda", "Passa pra você quando o assunto é delicado"]},
+    {"type": "cta", "title": "Seu WhatsApp atendendo **enquanto você corta**", "body": "Planos a partir de R$ 97/mês, sem fidelidade."}
+  ]
+}

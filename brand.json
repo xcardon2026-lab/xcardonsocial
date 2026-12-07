@@ -1,0 +1,16 @@
+{
+  "nome": "XCardon",
+  "site": "xcardon.com.br",
+  "instagram": "@xcardon.oficial",
+  "logo": "brand/logo.png",
+  "cta_padrao": "Teste no xcardon.com.br",
+  "chrome": "/usr/bin/google-chrome",
+  "cores": {
+    "fundo": "#060912",
+    "texto": "#F5F7FB",
+    "texto2": "#AEB6C8",
+    "acento": "#2EE6A6",
+    "acento2": "#3B82F6",
+    "chat_fundo": "#0E1424"
+  }
+}
