@@ -1,0 +1,51 @@
+{
+  "slides": [
+    {
+      "type": "capa",
+      "kicker": "BARBEARIAS",
+      "title": "\"Surgiu um imprevisto, dá pra **mudar meu horário?**\"",
+      "subtitle": "Veja o XCardon remarcando no seu WhatsApp enquanto você corta cabelo."
+    },
+    {
+      "type": "conversa",
+      "title": "Remarcado **sem você largar a máquina**",
+      "messages": [
+        {
+          "from": "cliente",
+          "text": "Oi, é o Lucas. Tive um imprevisto"
+        },
+        {
+          "from": "cliente",
+          "text": "Dá pra passar meu corte pra amanhã?"
+        },
+        {
+          "from": "xcardon",
+          "text": "Claro, Lucas! Amanhã tenho 9h30, 13h ou 18h livres."
+        },
+        {
+          "from": "cliente",
+          "text": "18h"
+        },
+        {
+          "from": "xcardon",
+          "text": "Pronto! Corte remarcado para amanhã às 18h."
+        }
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "O que o XCardon **fez sozinho**",
+      "items": [
+        "Reconheceu o cliente e o horário marcado",
+        "Juntou as duas mensagens numa resposta só",
+        "Ofereceu só horários livres da agenda",
+        "Confirmou o novo horário na hora"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Imprevisto do cliente **não vira buraco na agenda**",
+      "body": "Agendar, remarcar e cancelar 24h no seu WhatsApp. Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"
+    }
+  ]
+}
