@@ -12,7 +12,7 @@ Cada post fala de um nicho diferente: nunca repita o nicho do post anterior, nem
 duas vezes no mesmo dia. Pegue o `nicho` da última linha publicada do `historico.jsonl` e use o
 PRÓXIMO da lista abaixo (depois do 7 volta para o 1):
 1. Barbearias
-2. Salões de beleza
+2. Restaurantes e deliverys
 3. Clínicas e consultórios
 4. Estúdios (tatuagem, estética, pilates)
 5. Oficinas mecânicas
@@ -20,7 +20,11 @@ PRÓXIMO da lista abaixo (depois do 7 volta para o 1):
 7. Escritórios (contabilidade, advocacia, serviços)
 Domingo: o post das 18:30 é geral, para qualquer pequeno negócio (sem nicho, `"nicho":"Geral"`);
 ele não conta no rodízio (o post seguinte continua a lista a partir do último nicho usado).
-Adapte a pauta ao nicho (ex.: "corte" vira "consulta", "revisão", "sessão", "pedido").
+Adapte a pauta ao nicho (ex.: "corte" vira "consulta", "revisão", "sessão", "reserva").
+Restaurantes e deliverys: foque em responder cardápio, preços, horário de funcionamento, endereço e
+taxa/área de entrega cadastrados, agendar reservas e passar para a equipe o que pedir uma pessoa.
+NÃO prometa que o XCardon fecha pedidos, recebe pagamento ou integra com apps de delivery
+(isso não está na base de conhecimento). Hashtags: #restaurante #delivery #hamburgueria #pizzaria ...
 
 ## Banco de pautas — 10:30 (dor / educativo)
 - Quanto custa um cliente que não foi respondido
