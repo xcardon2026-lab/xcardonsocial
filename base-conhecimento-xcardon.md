@@ -12,8 +12,8 @@ Site: xcardon.com.br
 Empresa: Universal Capital Consultoria Financeira LTDA — Poá/SP
 
 ## Para quem é
-Negócios que atendem pelo WhatsApp: salões, barbearias, clínicas, estúdios, oficinas, consultórios,
-escritórios e lojas.
+Qualquer negócio, de qualquer nicho, que precise atender clientes pelo WhatsApp. Exemplos: salões,
+barbearias, clínicas, consultórios, estúdios, oficinas, escritórios, lojas, restaurantes e deliverys.
 Nicho inicial do marketing: barbearias e salões de beleza.
 
 ## Funcionalidades (o que PODEMOS prometer)
