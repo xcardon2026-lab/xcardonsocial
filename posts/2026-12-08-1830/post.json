@@ -1,0 +1,25 @@
+{
+  "slides": [
+    {
+      "type": "capa",
+      "kicker": "RESTAURANTES E DELIVERYS",
+      "title": "Atendente no WhatsApp **sem trocar de número**",
+      "subtitle": "E sem deixar um celular ligado no balcão no meio do movimento."
+    },
+    {
+      "type": "lista",
+      "title": "Como funciona **no seu número**",
+      "items": [
+        "Usa o número do WhatsApp Business que seus clientes já salvaram",
+        "Não precisa de celular nem computador ligado",
+        "Responde cardápio, preços, horário e endereço que você cadastrou",
+        "Agenda reservas e passa para a equipe quando pedirem uma pessoa"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Seu número de sempre, **atendendo 24h**",
+      "body": "Resposta em menos de 10 segundos. Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"
+    }
+  ]
+}
