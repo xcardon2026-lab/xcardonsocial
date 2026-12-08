@@ -10,7 +10,7 @@
 ## Nicho de cada post (rodízio por post)
 Cada post fala de um nicho diferente: nunca repita o nicho do post anterior, nem use o mesmo nicho
 duas vezes no mesmo dia. Pegue o `nicho` da última linha publicada do `historico.jsonl` e use o
-PRÓXIMO da lista abaixo (depois do 7 volta para o 1):
+PRÓXIMO da lista abaixo (depois do último volta para o 1):
 1. Barbearias
 2. Restaurantes e deliverys
 3. Clínicas e consultórios
@@ -18,6 +18,9 @@ PRÓXIMO da lista abaixo (depois do 7 volta para o 1):
 5. Oficinas mecânicas
 6. Lojas
 7. Escritórios (contabilidade, advocacia, serviços)
+8. Academias
+9. Pet shops
+10. Imobiliárias
 Domingo: o post das 18:30 é geral, para qualquer pequeno negócio (sem nicho, `"nicho":"Geral"`);
 ele não conta no rodízio (o post seguinte continua a lista a partir do último nicho usado).
 Adapte a pauta ao nicho (ex.: "corte" vira "consulta", "revisão", "sessão", "reserva").

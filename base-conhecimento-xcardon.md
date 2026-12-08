@@ -13,7 +13,7 @@ Empresa: Universal Capital Consultoria Financeira LTDA — Poá/SP
 
 ## Para quem é
 Qualquer negócio, de qualquer nicho, que precise atender clientes pelo WhatsApp. Exemplos: salões,
-barbearias, clínicas, consultórios, estúdios, oficinas, escritórios, lojas, restaurantes e deliverys.
+barbearias, clínicas, consultórios, estúdios, oficinas, escritórios, lojas, restaurantes e deliverys, academias, pet shops e imobiliárias.
 Nicho inicial do marketing: barbearias e salões de beleza.
 
 ## Funcionalidades (o que PODEMOS prometer)
