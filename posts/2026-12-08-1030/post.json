@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "BARBEARIAS", "title": "Perguntou o preço e **sumiu**?", "subtitle": "Muitas vezes o cliente não some por causa do preço. Some porque a resposta demorou."},
+    {"type": "texto", "title": "Como o cliente **pesquisa hoje**", "body": "Ele manda \"quanto tá o corte?\" pra três barbearias de uma vez.\n\nQuem responde primeiro, com preço e horário, costuma levar o cliente.\n\nQuem responde duas horas depois encontra um \"já marquei, valeu\"."},
+    {"type": "lista", "title": "Por que a resposta **atrasa**", "items": ["Você está no meio de um corte", "A mensagem chegou à noite ou no domingo", "Ficou soterrada entre outras conversas", "Você respondeu o preço, mas não ofereceu horário"]},
+    {"type": "lista", "title": "Com o XCardon no **seu WhatsApp**", "items": ["Responde em menos de 10 segundos, 24h", "Informa só os preços que você cadastrou", "Já oferece os horários livres e agenda", "Passa pra você pedidos de desconto"]},
+    {"type": "cta", "title": "Responda **antes da concorrência**, sem largar a tesoura", "body": "Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
