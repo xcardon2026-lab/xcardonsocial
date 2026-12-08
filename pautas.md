@@ -7,17 +7,20 @@
 | 12:30 | Demonstração | Carrossel 3–4 slides com 1 slide `conversa`, ou arte única `conversa` | O XCardon "em ação" numa conversa simulada do nicho |
 | 18:30 | Decisão / oferta | Arte única ou carrossel curto (capa → lista → cta) | Objeção, comparação, plano, chamada para testar |
 
-## Nicho da semana (rodízio)
-Conte as semanas a partir de 07/12/2026 (semana 1 = 07/12 a 13/12) e repita o ciclo.
+## Nicho de cada post (rodízio por post)
+Cada post fala de um nicho diferente: nunca repita o nicho do post anterior, nem use o mesmo nicho
+duas vezes no mesmo dia. Pegue o `nicho` da última linha publicada do `historico.jsonl` e use o
+PRÓXIMO da lista abaixo (depois do 7 volta para o 1):
 1. Barbearias
 2. Salões de beleza
 3. Clínicas e consultórios
 4. Estúdios (tatuagem, estética, pilates)
 5. Oficinas mecânicas
-6. Barbearias e salões (de novo — nicho principal)
-7. Lojas
-8. Escritórios (contabilidade, advocacia, serviços)
-Domingo: post geral para qualquer pequeno negócio (sem nicho).
+6. Lojas
+7. Escritórios (contabilidade, advocacia, serviços)
+Domingo: o post das 18:30 é geral, para qualquer pequeno negócio (sem nicho, `"nicho":"Geral"`);
+ele não conta no rodízio (o post seguinte continua a lista a partir do último nicho usado).
+Adapte a pauta ao nicho (ex.: "corte" vira "consulta", "revisão", "sessão", "pedido").
 
 ## Banco de pautas — 10:30 (dor / educativo)
 - Quanto custa um cliente que não foi respondido

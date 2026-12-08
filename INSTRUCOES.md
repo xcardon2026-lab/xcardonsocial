@@ -10,7 +10,7 @@ no Instagram @xcardon.oficial pelo Windsor.ai. Os posts saem automaticamente, se
 2. Descubra o horário atual em America/Sao_Paulo e escolha o formato do horário (tabela em `pautas.md`).
    Se rodar fora da janela (ex.: atraso), use o horário mais próximo.
    Se `historico.jsonl` já tiver um post com o mesmo `data` e `horario`, NÃO publique de novo: encerre.
-3. Escolha o nicho da semana (tabela em `pautas.md`) e uma pauta que NÃO tenha sido usada nos últimos 14 dias
+3. Escolha o nicho do post pelo rodízio em `pautas.md` (cada post um nicho diferente, nunca o mesmo do post anterior) e uma pauta que NÃO tenha sido usada nos últimos 14 dias
    (compare com o campo `pauta` do histórico).
 4. Crie a pasta `posts/AAAA-MM-DD-HHMM/` com:
    - `post.json` com os slides (formato descrito no topo de `scripts/render.py`).
