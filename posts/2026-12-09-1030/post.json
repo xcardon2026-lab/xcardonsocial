@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "CLÍNICAS E CONSULTÓRIOS", "title": "A recepção fecha às 18h. **O WhatsApp não.**", "subtitle": "Paciente que quer marcar consulta à noite, no domingo ou no feriado fica esperando até a manhã seguinte."},
+    {"type": "texto", "title": "O que acontece **fora do horário**", "body": "O paciente lembra de marcar a consulta às 22h, depois que as crianças dormem.\n\nManda mensagem, não recebe resposta e deixa pra depois.\n\nNa manhã seguinte a recepção encontra a conversa parada, e às vezes ele já nem lembra mais."},
+    {"type": "lista", "title": "As mensagens que **mais chegam** à noite", "items": ["\"Tem horário essa semana?\"", "\"Quanto custa a consulta?\"", "\"Qual o endereço da clínica?\"", "\"Preciso remarcar minha consulta\""]},
+    {"type": "lista", "title": "Com o XCardon no **seu WhatsApp**", "items": ["Responde 24h, em menos de 10 segundos", "Informa só valores e serviços que você cadastrou", "Oferece horários livres e agenda, sem duplo agendamento", "Remarca e cancela quando o paciente pede", "Passa para a recepção o que ele não sabe responder"]},
+    {"type": "cta", "title": "Sua agenda **aberta 24h**, sem ninguém de plantão no celular", "body": "Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
