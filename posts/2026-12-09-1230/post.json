@@ -1,0 +1,47 @@
+{
+  "slides": [
+    {
+      "type": "capa",
+      "kicker": "ESTÚDIOS",
+      "title": "\"Quanto custa?\" no meio da **aula de pilates**",
+      "subtitle": "Veja o XCardon respondendo com a sua tabela de preços enquanto você atende."
+    },
+    {
+      "type": "conversa",
+      "title": "Preço na hora, **da sua tabela**",
+      "messages": [
+        {
+          "from": "cliente",
+          "text": "Quanto é a aula experimental?"
+        },
+        {
+          "from": "xcardon",
+          "text": "Custa R$ 50. Quer agendar? Quinta tenho 8h ou 10h."
+        },
+        {
+          "from": "cliente",
+          "text": "8h"
+        },
+        {
+          "from": "xcardon",
+          "text": "Pronto! Agendada para quinta às 8h."
+        }
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "O que o XCardon **fez sozinho**",
+      "items": [
+        "Respondeu o preço que você cadastrou",
+        "Não inventou valor nem serviço",
+        "Ofereceu só horários livres da agenda",
+        "Agendou sem você parar a aula"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Quem pergunta o preço **já sai com horário marcado**",
+      "body": "Atendente 24h no seu WhatsApp. Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"
+    }
+  ]
+}
