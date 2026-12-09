@@ -1,0 +1,25 @@
+{
+  "slides": [
+    {
+      "type": "capa",
+      "kicker": "OFICINAS MECÂNICAS",
+      "title": "\"Meu cliente prefere **falar com gente**\"",
+      "subtitle": "Tudo bem. O XCardon cuida do básico e passa para você o que precisa de um mecânico."
+    },
+    {
+      "type": "lista",
+      "title": "Quem faz **o quê**",
+      "items": [
+        "XCardon: horário, endereço, serviços e preços que você cadastrou",
+        "XCardon: agenda a revisão só em horário livre",
+        "Você: orçamento fora da tabela, reclamação e pedido de desconto",
+        "Chega para você com o resumo da conversa, sem perguntar tudo de novo"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "O robô atende o básico. **A conversa importante é sua.**",
+      "body": "Atendente 24h no seu WhatsApp. Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"
+    }
+  ]
+}
