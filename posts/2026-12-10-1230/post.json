@@ -1,0 +1,42 @@
+{
+  "slides": [
+    {
+      "type": "capa",
+      "kicker": "ESCRITÓRIOS",
+      "title": "Seu escritório fala **\"prezado\"** ou **\"oi, tudo bem?\"**",
+      "subtitle": "Veja a mesma pergunta respondida no tom formal e no tom descontraído."
+    },
+    {
+      "type": "conversa",
+      "title": "Tom **formal**",
+      "messages": [
+        {
+          "from": "cliente",
+          "text": "Bom dia. Vocês fazem declaração de imposto de renda? Qual o valor?"
+        },
+        {
+          "from": "xcardon",
+          "text": "Bom dia! Sim, realizamos a declaração. O valor é R$ 250. Deseja agendar uma reunião? Temos terça às 10h ou quarta às 15h."
+        },
+        {
+          "from": "cliente",
+          "text": "Terça às 10h."
+        },
+        {
+          "from": "xcardon",
+          "text": "Perfeito. Reunião agendada para terça às 10h."
+        }
+      ]
+    },
+    {
+      "type": "texto",
+      "title": "Mesma pergunta, tom **descontraído**",
+      "body": "SIMULAÇÃO:\n\"Oi! Fazemos sim 😊 Sai por R$ 250. Bora marcar uma conversa? Tenho terça às 10h ou quarta às 15h.\"\n\nVocê escolhe o jeito do seu escritório: formal ou descontraído, com ou sem emoji. As informações são **só as que você cadastrou**."
+    },
+    {
+      "type": "cta",
+      "title": "Atendimento **com a cara do seu escritório**, 24h",
+      "body": "Responde, agenda e passa para a equipe quando precisa. Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"
+    }
+  ]
+}
