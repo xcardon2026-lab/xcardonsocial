@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "LOJAS", "title": "As **5 perguntas** que sua loja responde o dia inteiro", "subtitle": "Você está no balcão atendendo e o WhatsApp não para de apitar com as mesmas dúvidas."},
+    {"type": "lista", "title": "Sempre **as mesmas 5**", "items": ["\"Quanto custa?\"", "\"Que horas vocês abrem?\"", "\"Onde fica a loja?\"", "\"Vocês trabalham com essa marca?\"", "\"Aceita cartão? Parcela?\""]},
+    {"type": "texto", "title": "Enquanto isso, **no balcão**", "body": "Você para de atender quem está na loja para responder o celular.\n\nOu deixa o celular pra depois, e o cliente do WhatsApp fica sem resposta.\n\nQuando você finalmente responde, ele já comprou em outro lugar."},
+    {"type": "lista", "title": "Com o XCardon no **seu WhatsApp**", "items": ["Responde 24h, em menos de 10 segundos", "Usa só os preços, horários e formas de pagamento que você cadastrou", "Junta as mensagens picadas numa resposta só", "Passa para você, com resumo, o que ele não sabe responder"]},
+    {"type": "cta", "title": "Você atende o balcão. **Ele atende o WhatsApp.**", "body": "Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
