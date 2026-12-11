@@ -1,0 +1,35 @@
+{
+  "slides": [
+    {
+      "type": "capa",
+      "kicker": "BARBEARIAS",
+      "title": "Sua barbearia **antes e depois** de um atendente 24h",
+      "subtitle": "Mesma cadeira, mesmo barbeiro. A diferença está em quem responde o WhatsApp."
+    },
+    {
+      "type": "lista",
+      "title": "**Antes**",
+      "items": [
+        "Cliente pede horário à noite e só recebe resposta no dia seguinte",
+        "Você para o corte para responder \"quanto custa a barba?\"",
+        "Agenda no caderno e o mesmo horário marcado duas vezes",
+        "Quem não teve resposta a tempo marca em outro lugar"
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "**Depois**",
+      "items": [
+        "Resposta em menos de 10 segundos, 24 horas por dia",
+        "Preços e serviços respondidos só com o que você cadastrou",
+        "Agendamento só nos horários livres, sem duplo agendamento",
+        "Reclamação ou pedido de desconto vai para você, com resumo da conversa"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp atendendo e agendando **24h**, sem você largar a máquina.",
+      "body": "No número que você já usa. Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"
+    }
+  ]
+}
