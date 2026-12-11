@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "PET SHOPS", "title": "Dois cachorros, **um horário** de banho", "subtitle": "Quando a agenda vive no caderno e no WhatsApp ao mesmo tempo, o encaixe duplo é questão de tempo."},
+    {"type": "texto", "title": "Como o **duplo agendamento** acontece", "body": "Você marca o banho da Mel às 10h pelo WhatsApp.\n\nNo mesmo dia, alguém da equipe anota o Thor às 10h no caderno.\n\nOs dois tutores chegam juntos. Um deles vai esperar, e sair chateado."},
+    {"type": "lista", "title": "O que isso **custa** pro pet shop", "items": ["Tutor esperando no balcão", "Equipe correndo para dar conta", "Banho e tosa feitos com pressa", "Cliente que não volta"]},
+    {"type": "lista", "title": "Com o XCardon no **seu WhatsApp**", "items": ["Coleta nome, serviço e dia do agendamento", "Oferece só os horários livres", "Evita marcar dois clientes no mesmo horário", "Permite remarcar e cancelar pelo próprio WhatsApp", "Painel com os agendamentos em tempo real"]},
+    {"type": "cta", "title": "Um horário, **um pet.**", "body": "Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
