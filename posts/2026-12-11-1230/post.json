@@ -1,0 +1,35 @@
+{
+  "slides": [
+    {
+      "type": "capa",
+      "kicker": "IMOBILIÁRIAS",
+      "title": "O cliente quer **negociar o aluguel**. Quem responde?",
+      "subtitle": "Veja o atendente virtual passar a negociação para o corretor, com o resumo pronto."
+    },
+    {
+      "type": "conversa",
+      "title": "Pedido de desconto vai **para o corretor**",
+      "messages": [
+        {"from": "cliente", "text": "Oi! Vi o apartamento de 2 quartos no Centro. Qual o valor do aluguel?"},
+        {"from": "xcardon", "text": "Oi! O aluguel desse apartamento é R$ 1.800 por mês, mais condomínio de R$ 350."},
+        {"from": "cliente", "text": "Consegue fazer por R$ 1.600?"},
+        {"from": "xcardon", "text": "Negociação de valor é com o nosso corretor. Já passei a conversa para ele, com resumo."}
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "O que o corretor **recebe**",
+      "items": [
+        "A conversa inteira, sem precisar perguntar tudo de novo",
+        "Um resumo: imóvel, valor informado e o pedido do cliente",
+        "O aviso da transferência no painel, em tempo real",
+        "Valores sempre os que você cadastrou: a IA não inventa desconto"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "A IA atende. **Quem negocia é você.**",
+      "body": "Responde, agenda e transfere com resumo, 24h, no número que você já usa. Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"
+    }
+  ]
+}
