@@ -1,0 +1,36 @@
+{
+  "slides": [
+    {
+      "type": "capa",
+      "kicker": "ESTÚDIOS",
+      "title": "Seu estúdio precisa de um **atendente virtual**?",
+      "subtitle": "Tatuagem, estética ou pilates: faça o checklist e descubra em 1 minuto."
+    },
+    {
+      "type": "lista",
+      "title": "Marque o que **acontece aí**",
+      "items": [
+        "Você para a sessão para responder \"quanto custa?\"",
+        "Mensagem da noite e do domingo fica sem resposta",
+        "A agenda vive no caderno e o horário sai duplicado",
+        "Cliente pergunta, não recebe resposta a tempo e some",
+        "Você responde as mesmas perguntas várias vezes por dia"
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "Marcou 2 ou mais? O **XCardon** resolve",
+      "items": [
+        "Responde em menos de 10 segundos, 24 horas por dia",
+        "Preços e serviços só com o que você cadastrou",
+        "Agenda apenas nos horários livres, sem duplo agendamento",
+        "Assunto novo ou reclamação vai para você, com resumo"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp atendendo e agendando **24h**, sem você parar a sessão.",
+      "body": "No número que você já usa. Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"
+    }
+  ]
+}
