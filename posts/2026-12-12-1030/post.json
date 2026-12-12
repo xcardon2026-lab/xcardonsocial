@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "RESTAURANTES", "title": "A mesa reservada que **ficou vazia**", "subtitle": "O cliente até queria avisar que não vinha. Só que ninguém respondeu a tempo."},
+    {"type": "texto", "title": "Como a reserva **se perde**", "body": "Sábado, 18h. O cliente manda: \"Dá pra passar minha mesa das 20h para amanhã?\"\n\nA cozinha está a todo vapor, o salão lotando, e a mensagem fica para depois.\n\nEle não recebe resposta, desiste e não aparece. A mesa fica guardada a noite toda."},
+    {"type": "lista", "title": "O que isso **custa** pro restaurante", "items": ["Mesa parada no horário mais disputado", "Cliente da fila que foi embora", "Reserva remarcada que virou reserva perdida", "Equipe tentando responder no meio do serviço"]},
+    {"type": "lista", "title": "Com o XCardon no **seu WhatsApp**", "items": ["Responde na hora, 24 horas por dia", "Deixa o cliente remarcar ou cancelar a reserva", "Oferece só os horários livres", "Reconhece clientes recorrentes", "Mostra as reservas no painel em tempo real"]},
+    {"type": "cta", "title": "Desmarcou? **Remarca na hora.**", "body": "Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
