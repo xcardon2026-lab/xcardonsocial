@@ -1,0 +1,47 @@
+{
+  "slides": [
+    {
+      "type": "capa",
+      "kicker": "CLÍNICAS E CONSULTÓRIOS",
+      "title": "Três mensagens picadas. **Uma resposta só.**",
+      "subtitle": "Veja o atendente virtual esperar o paciente terminar de digitar antes de responder."
+    },
+    {
+      "type": "conversa",
+      "title": "Escreveu aos pedaços? **Resposta inteira.**",
+      "messages": [
+        {
+          "from": "cliente",
+          "text": "oi"
+        },
+        {
+          "from": "cliente",
+          "text": "queria marcar um retorno"
+        },
+        {
+          "from": "cliente",
+          "text": "tem quinta à tarde?"
+        },
+        {
+          "from": "xcardon",
+          "text": "Oi! Na quinta à tarde tenho 14h ou 16h30 livres. Qual prefere? E seu nome completo, por favor."
+        }
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "Por que isso **importa**",
+      "items": [
+        "O paciente não recebe três respostas soltas e confusas",
+        "Só aparecem horários livres: nada de horário marcado duas vezes",
+        "Nome, serviço e dia ficam anotados no agendamento",
+        "Assunto novo ou reclamação vai para a recepção, com resumo"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp agendando **24h, sem você parar a consulta.**",
+      "body": "Responde em menos de 10 segundos, no número que você já usa. Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"
+    }
+  ]
+}
