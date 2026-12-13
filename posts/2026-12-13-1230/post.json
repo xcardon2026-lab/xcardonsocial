@@ -1,0 +1,47 @@
+{
+  "slides": [
+    {
+      "type": "capa",
+      "kicker": "LOJAS",
+      "title": "Cliente chateado no WhatsApp. **E agora?**",
+      "subtitle": "Veja o atendente virtual acolher a reclamação e passar para a sua equipe, com resumo."
+    },
+    {
+      "type": "conversa",
+      "title": "Reclamação? **Vai direto para a equipe.**",
+      "messages": [
+        {
+          "from": "cliente",
+          "text": "Comprei uma blusa ontem e a costura já abriu. Tô chateada."
+        },
+        {
+          "from": "xcardon",
+          "text": "Poxa, sinto muito! Qual seu nome? Vou passar para a equipe da loja."
+        },
+        {
+          "from": "cliente",
+          "text": "Carla"
+        },
+        {
+          "from": "xcardon",
+          "text": "Obrigado, Carla. Já encaminhei com um resumo. Uma pessoa da loja segue com você por aqui."
+        }
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "O que acontece **por trás**",
+      "items": [
+        "A conversa vai para a equipe com um resumo do problema",
+        "Ninguém precisa perguntar tudo de novo para a cliente",
+        "A IA não inventa solução: quem decide é a loja",
+        "No painel, você vê em tempo real as conversas transferidas"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp atendendo **24h, sem você largar o balcão.**",
+      "body": "Responde em menos de 10 segundos, no número que você já usa. Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"
+    }
+  ]
+}
