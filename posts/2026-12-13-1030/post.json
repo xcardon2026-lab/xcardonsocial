@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "OFICINAS MECÂNICAS", "title": "A agenda da oficina **cabe num caderno?**", "subtitle": "Funciona até o dia em que dois carros chegam para o mesmo horário."},
+    {"type": "texto", "title": "O dia a dia **com caderno**", "body": "O cliente pede pelo WhatsApp: \"Tem horário pra revisão na quinta?\"\n\nVocê está embaixo de um carro, com a mão na graxa. Responde à noite, de cabeça, sem olhar o caderno.\n\nNa quinta, aparecem dois carros para o mesmo box. E alguém vai ter que esperar."},
+    {"type": "lista", "title": "Onde a agenda no papel **falha**", "items": ["Horário marcado duas vezes", "Pedido que chega fora do expediente e fica sem resposta", "Remarcação anotada em cima da outra", "Só quem está com o caderno sabe o que está livre"]},
+    {"type": "lista", "title": "Com o XCardon no **seu WhatsApp**", "items": ["Coleta nome, serviço e dia do cliente", "Oferece só os horários livres", "Evita duplo agendamento", "Deixa o cliente remarcar ou cancelar", "Mostra tudo no painel em tempo real"]},
+    {"type": "cta", "title": "Menos caderno, **mais carro no elevador.**", "body": "Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
