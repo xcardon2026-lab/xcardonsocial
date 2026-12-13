@@ -1,0 +1,25 @@
+{
+  "slides": [
+    {
+      "type": "capa",
+      "kicker": "PEQUENOS NEGÓCIOS",
+      "title": "Testar um atendente virtual **sem ficar preso** a contrato",
+      "subtitle": "Os planos do XCardon são mensais e sem fidelidade. Não gostou? Cancela quando quiser."
+    },
+    {
+      "type": "lista",
+      "title": "Planos mensais, **sem fidelidade**",
+      "items": [
+        "Essencial: R$ 97/mês, até 1.000 conversas, agendamento e transferência para a equipe",
+        "Profissional: R$ 197/mês, até 3.000 conversas, regras de agenda e suporte prioritário",
+        "Empresa: R$ 397/mês, até 10.000 conversas, 2 números e ajuda na configuração",
+        "Responder clientes não tem custo extra da Meta"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp atendendo e agendando **24h**, sem você parar o que está fazendo.",
+      "body": "No número que você já usa. Sem fidelidade. Teste no xcardon.com.br"
+    }
+  ]
+}
