@@ -1,0 +1,38 @@
+{
+  "scenes": [
+    {
+      "type": "gancho",
+      "kicker": "ESCRITÓRIOS",
+      "title": "O cliente perguntou algo que **ninguém cadastrou**. E agora?",
+      "subtitle": "Veja o que o XCardon faz no seu WhatsApp."
+    },
+    {
+      "type": "conversa",
+      "title": "Assunto novo? **Vai para a equipe.**",
+      "messages": [
+        {
+          "from": "cliente",
+          "text": "Boa noite! Vocês fazem inventário de herança?"
+        },
+        {
+          "from": "xcardon",
+          "text": "Boa noite! Esse assunto vou passar para a nossa equipe, para você ter a resposta certa."
+        },
+        {
+          "from": "xcardon",
+          "text": "Já enviei o resumo da sua mensagem. O escritório te responde por aqui."
+        }
+      ]
+    },
+    {
+      "type": "texto",
+      "title": "A IA **não inventa**.",
+      "body": "Responde só com o que você cadastrou. Quando não sabe, passa para você com resumo."
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp atendendo **24h**, sem você parar o que está fazendo.",
+      "body": "No número que você já usa. Sem fidelidade."
+    }
+  ]
+}

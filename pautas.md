@@ -4,7 +4,7 @@
 | Horário | Objetivo | Formato | Ideia |
 |---|---|---|---|
 | 10:30 | Dor / educativo | Carrossel 4–6 slides (capa → texto/lista → cta) | Problema do dia a dia do nicho e como resolver |
-| 12:30 | Demonstração | Carrossel 3–4 slides com 1 slide `conversa`, ou arte única `conversa` | O XCardon "em ação" numa conversa simulada do nicho |
+| 12:30 | Demonstração | **Reels** (vídeo vertical 20–35 s: gancho → conversa → texto ou lista → cta) | O XCardon "em ação" numa conversa simulada do nicho, mensagem por mensagem |
 | 18:30 | Decisão / oferta | Arte única ou carrossel curto (capa → lista → cta) | Objeção, comparação, plano, chamada para testar |
 
 ## Nicho de cada post (rodízio por post)
@@ -41,7 +41,7 @@ NÃO prometa que o XCardon fecha pedidos, recebe pagamento ou integra com apps d
 - Cliente que desmarca em cima da hora: como facilitar a remarcação
 - Por que responder rápido vira venda
 
-## Banco de pautas — 12:30 (demonstração)
+## Banco de pautas — 12:30 (demonstração, em Reels)
 - Cliente pede horário à noite e o XCardon agenda
 - Cliente pergunta preço e o XCardon responde com a tabela cadastrada
 - Cliente quer remarcar e o XCardon oferece horários livres

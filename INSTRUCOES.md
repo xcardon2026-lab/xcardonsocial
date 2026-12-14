@@ -13,23 +13,35 @@ no Instagram @xcardon.oficial pelo Windsor.ai. Os posts saem automaticamente, se
 3. Escolha o nicho do post pelo rodízio em `pautas.md` (cada post um nicho diferente, nunca o mesmo do post anterior) e uma pauta que NÃO tenha sido usada nos últimos 14 dias
    (compare com o campo `pauta` do histórico).
 4. Crie a pasta `posts/AAAA-MM-DD-HHMM/` com:
-   - `post.json` com os slides (formato descrito no topo de `scripts/render.py`).
+   - 10:30 e 18:30: `post.json` com os slides (formato descrito no topo de `scripts/render.py`).
      Carrossel: 3 a 6 slides. Arte única: 1 slide. Use **trecho** para destacar palavras.
+   - 12:30 (Reels, decisão do Jeff em 13/12/2026): `reel.json` com as cenas (formato no topo de
+     `scripts/render_reel.py`; modelo em `posts/exemplo-reel/reel.json`). Sequência: `gancho` → `conversa`
+     (2 a 4 mensagens curtas) → `texto` ou `lista` → `cta`. O vídeo deve ficar entre 20 e 35 segundos:
+     se passar, encurte os textos.
    - `legenda.txt`: legenda pronta (regras abaixo).
-5. Gere as imagens: `python3 scripts/render.py posts/AAAA-MM-DD-HHMM/post.json`.
-   Se der "texto demais", encurte o texto e gere de novo.
-   Abra pelo menos o slide 1 com a ferramenta de leitura de imagem e confira se está legível e sem erro.
+5. Gere as artes:
+   - Imagens: `python3 scripts/render.py posts/AAAA-MM-DD-HHMM/post.json`.
+     Abra pelo menos o slide 1 com a ferramenta de leitura de imagem e confira se está legível e sem erro.
+   - Reels: `python3 scripts/render_reel.py posts/AAAA-MM-DD-HHMM/reel.json` (gera `reel.mp4` e `capa.jpg`;
+     leva cerca de 1 minuto). Abra `capa.jpg` e extraia 2 ou 3 quadros do meio do vídeo com
+     `ffmpeg -ss <segundos> -i reel.mp4 -frames:v 1 quadro.jpg` (na pasta de rascunho, não no repositório)
+     para conferir a conversa e o selo SIMULAÇÃO.
+   Se der "texto demais" ou "máximo 60", encurte o texto e gere de novo.
 6. `git add`, `git commit -m "post AAAA-MM-DD HH:MM"` e `git push` para a branch main.
    Pegue o SHA do commit (`git rev-parse HEAD`).
 7. Monte as URLs públicas com o SHA (evita cache):
    `https://raw.githubusercontent.com/xcardon2026-lab/xcardonsocial/<SHA>/posts/AAAA-MM-DD-HHMM/slide-N.jpg`
+   (Reels: `.../reel.mp4` e `.../capa.jpg`)
    Confirme que a primeira URL responde 200 antes de publicar (curl -sI). Se não responder, espere 30 s e tente de novo uma vez.
 8. Publique pelo Windsor.ai (connector `instagram`, conta `17841428010658474`):
    - 2 ou mais slides: ação `create_carousel_post` com `image_urls` e `caption`.
    - 1 slide: ação `create_image_post` com `image_url` e `caption`.
+   - Reels (12:30): ação `create_video_post` com `video_url` (reel.mp4), `cover_url` (capa.jpg),
+     `share_to_feed: true` e `caption`.
 9. Acrescente uma linha em `historico.jsonl`:
    `{"data":"AAAA-MM-DD","horario":"HH:MM","nicho":"...","pauta":"...","formato":"...","titulo":"...","media_id":"...","status":"publicado"}`
-   e faça commit + push.
+   e faça commit + push. No Reels, use `"formato":"reels 30s"` (com a duração real).
 10. Se a publicação falhar, tente uma única vez mais. Se falhar de novo, registre `"status":"falhou","erro":"..."`
     no histórico e NÃO insista; avise no resumo final da execução.
 
