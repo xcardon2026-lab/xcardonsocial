@@ -1,0 +1,30 @@
+{
+  "scenes": [
+    {
+      "type": "gancho",
+      "kicker": "ACADEMIAS",
+      "title": "O aluno voltou a chamar. Seu WhatsApp **lembra dele**?",
+      "subtitle": "Veja o XCardon reconhecendo um aluno de sempre."
+    },
+    {
+      "type": "conversa",
+      "title": "Aluno de sempre, **atendimento de sempre.**",
+      "messages": [
+        {"from": "cliente", "text": "Oi! Quero marcar minha reavaliação física."},
+        {"from": "xcardon", "text": "Oi, Carla! Que bom falar com você de novo. Tenho quinta às 7h ou sábado às 9h. Qual prefere?"},
+        {"from": "cliente", "text": "Sábado às 9h!"},
+        {"from": "xcardon", "text": "Pronto, Carla! Reavaliação marcada para sábado às 9h."}
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "O que o XCardon faz **sozinho**:",
+      "items": ["Reconhece quem já é aluno", "Oferece só horários livres", "Remarca e cancela quando pedem"]
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp atendendo **24h**, sem você parar o treino.",
+      "body": "No número que você já usa. Sem fidelidade."
+    }
+  ]
+}
