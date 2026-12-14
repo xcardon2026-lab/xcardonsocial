@@ -1,0 +1,35 @@
+{
+  "slides": [
+    {
+      "type": "capa",
+      "kicker": "PET SHOPS",
+      "title": "O tutor perguntou do banho. Quanto tempo ele **espera a resposta**?",
+      "subtitle": "Enquanto você está com a mão no secador, o XCardon responde no seu WhatsApp em menos de 10 segundos."
+    },
+    {
+      "type": "conversa",
+      "title": "Resposta na hora, **a qualquer hora**",
+      "messages": [
+        {"from": "cliente", "text": "Oi! Tem horário de banho pro meu cachorro amanhã?"},
+        {"from": "xcardon", "text": "Oi! Tenho sim 🐶 Amanhã estão livres às 9h e às 14h. Qual fica melhor? Me passa seu nome e o nome do pet."},
+        {"from": "cliente", "text": "14h. Sou a Ana, ele é o Thor."},
+        {"from": "xcardon", "text": "Prontinho, Ana! Banho do Thor agendado para amanhã às 14h."}
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "O que o XCardon faz **enquanto você cuida dos pets**",
+      "items": [
+        "Responde em menos de 10 segundos, 24 horas por dia",
+        "Agenda banho e tosa só nos horários livres, sem marcar dois no mesmo horário",
+        "Usa só os preços e serviços que você cadastrou",
+        "Passa para você o que precisa de uma pessoa, com o resumo da conversa"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp atendendo e agendando **24h**, sem você largar o secador.",
+      "body": "No número que você já usa. Sem fidelidade. Teste no xcardon.com.br"
+    }
+  ]
+}
