@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "ESCRITÓRIOS", "title": "Quanto do seu dia vai **para responder WhatsApp?**", "subtitle": "Contabilidade, advocacia, serviços: a mensagem não espera você terminar o trabalho."},
+    {"type": "texto", "title": "Um dia **comum** no escritório", "body": "Você abre a planilha do cliente. Chega: \"Qual o horário de vocês?\"\n\nVolta para o documento. Chega: \"Quais documentos eu preciso levar?\"\n\nCada pergunta parece rápida. Mas cada uma tira você do que estava fazendo."},
+    {"type": "lista", "title": "Faça a conta **hoje**", "items": ["Quantas vezes você parou para responder?", "Quantas eram a mesma pergunta de sempre?", "Quantas chegaram fora do expediente?", "Quanto tempo levou para voltar ao foco?"]},
+    {"type": "lista", "title": "O XCardon cuida do **repetitivo**", "items": ["Responde horário, endereço e serviços que você cadastrou", "Agenda reuniões e atendimentos só nos horários livres", "Tom formal ou descontraído, como o seu escritório fala", "Assunto que pede um especialista vai para a equipe, com resumo"]},
+    {"type": "cta", "title": "Seu tempo de volta **para o trabalho que importa.**", "body": "Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
