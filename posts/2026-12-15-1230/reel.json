@@ -1,0 +1,29 @@
+{
+  "scenes": [
+    {
+      "type": "gancho",
+      "kicker": "BARBEARIAS",
+      "title": "O cliente pediu algo que **não está na sua tabela**.",
+      "subtitle": "Veja o que o XCardon faz em vez de inventar."
+    },
+    {
+      "type": "conversa",
+      "title": "Não sabe? **Passa para você.**",
+      "messages": [
+        {"from": "cliente", "text": "Vocês atendem em casa? É para o noivo e 4 padrinhos."},
+        {"from": "xcardon", "text": "Que legal! Esse pedido eu vou passar para o barbeiro, para você ter a resposta certa."},
+        {"from": "xcardon", "text": "Já enviei o resumo. Ele te responde aqui mesmo."}
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "O XCardon **não chuta**:",
+      "items": ["Responde só com o que você cadastrou", "Assunto novo vai para a equipe", "Você recebe o resumo da conversa"]
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp atendendo **24h**, sem você largar a tesoura.",
+      "body": "No número que você já usa. Sem fidelidade."
+    }
+  ]
+}
