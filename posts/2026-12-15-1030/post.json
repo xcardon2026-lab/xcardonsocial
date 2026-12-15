@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "IMOBILIÁRIAS", "title": "Quanto custa o cliente **que ficou sem resposta?**", "subtitle": "Ele perguntou do imóvel às 21h. Ninguém respondeu. De manhã, já tinha falado com outra imobiliária."},
+    {"type": "texto", "title": "O cliente de imóvel **não espera**", "body": "Quem procura casa ou apartamento manda mensagem para várias imobiliárias ao mesmo tempo.\n\nQuem responde primeiro marca a visita.\n\nQuem demora, muitas vezes nem fica sabendo que perdeu."},
+    {"type": "lista", "title": "Faça a conta **na sua imobiliária**", "items": ["Quantas mensagens chegaram ontem à noite?", "Quantas ficaram sem resposta até a manhã?", "Quantas eram perguntas simples de horário e endereço?", "Quanto vale uma visita que virou negócio?"]},
+    {"type": "lista", "title": "O XCardon **responde por você**", "items": ["Atende 24 horas, com resposta em menos de 10 segundos", "Responde só com as informações que você cadastrou", "Agenda visitas e atendimentos só nos horários livres", "Negociação e assunto novo vão para o corretor, com resumo"]},
+    {"type": "cta", "title": "Cliente respondido **é visita marcada.**", "body": "Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
