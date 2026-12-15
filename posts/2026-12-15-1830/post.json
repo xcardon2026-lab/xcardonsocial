@@ -1,0 +1,30 @@
+{
+  "slides": [
+    {
+      "type": "capa",
+      "kicker": "RESTAURANTES E DELIVERYS",
+      "title": "Cada cliente que pergunta o cardápio **vai virar uma conta a mais**?",
+      "subtitle": "Uma dúvida comum de quem pensa em colocar um atendente virtual no WhatsApp do restaurante."
+    },
+    {
+      "type": "texto",
+      "title": "Responder o cliente **não tem custo extra**",
+      "body": "Quando o cliente chama você no WhatsApp e o XCardon responde, não existe cobrança extra da Meta por essa resposta.\n\nSó as mensagens que a empresa inicia (campanhas, lembretes) seguem a tabela oficial do WhatsApp."
+    },
+    {
+      "type": "lista",
+      "title": "O que cabe na sua **mensalidade fixa**",
+      "items": [
+        "Respostas sobre cardápio, preços, horário, endereço e taxa de entrega que você cadastrou",
+        "Reservas agendadas só nos horários livres",
+        "Atendimento 24 horas, resposta em menos de 10 segundos",
+        "Conversa passada para a equipe quando precisa de uma pessoa"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "A partir de **R$ 97/mês**, até 1.000 conversas. Sem fidelidade.",
+      "body": "No número do WhatsApp Business que você já usa, sem precisar deixar celular ligado."
+    }
+  ]
+}
