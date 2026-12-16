@@ -1,0 +1,34 @@
+{
+  "scenes": [
+    {
+      "type": "gancho",
+      "kicker": "ESTÚDIOS",
+      "title": "Você está na sessão. **Quem marcou horário** enquanto isso?",
+      "subtitle": "Veja o painel do XCardon em ação."
+    },
+    {
+      "type": "conversa",
+      "title": "O cliente agenda **pelo WhatsApp**.",
+      "messages": [
+        {"from": "cliente", "text": "Oi! Tem horário de pilates quinta à tarde?"},
+        {"from": "xcardon", "text": "Oi! Quinta tenho 15h e 17h livres. Qual prefere?"},
+        {"from": "cliente", "text": "17h, por favor. Sou a Carla."},
+        {"from": "xcardon", "text": "Pronto, Carla! Pilates quinta às 17h confirmado."}
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "E você vê tudo **no painel**:",
+      "items": [
+        "Agendamentos em tempo real",
+        "Conversas passadas para a equipe",
+        "Botão para ligar e desligar o atendente"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp atendendo **24h**, sem você parar a sessão.",
+      "body": "No número que você já usa. Sem fidelidade."
+    }
+  ]
+}
