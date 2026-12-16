@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "CLÍNICAS E CONSULTÓRIOS", "title": "Responder rápido **vira consulta marcada**", "subtitle": "O paciente pediu horário pelo WhatsApp. A recepção estava ocupada. Quando respondeu, ele já tinha marcado em outro lugar."},
+    {"type": "texto", "title": "Quem procura consulta **quer resolver logo**", "body": "Muita gente manda mensagem para mais de uma clínica ao mesmo tempo.\n\nA primeira que responde com horário disponível costuma ficar com o paciente.\n\nA resposta que chega horas depois encontra alguém que já resolveu."},
+    {"type": "lista", "title": "Por que a resposta **demora** na clínica", "items": ["A recepção está atendendo quem já chegou", "O profissional está em consulta", "A mensagem chega à noite, no fim de semana ou no feriado", "Cada pergunta simples espera a fila do WhatsApp"]},
+    {"type": "lista", "title": "O XCardon **responde na hora**", "items": ["Atende 24 horas, com resposta em menos de 10 segundos", "Responde só com as informações que você cadastrou", "Agenda consultas só nos horários livres, sem duplo agendamento", "Assunto novo ou reclamação vai para a equipe, com resumo"]},
+    {"type": "cta", "title": "Paciente respondido **é paciente agendado.**", "body": "Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
