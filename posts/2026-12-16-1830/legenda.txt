@@ -1,0 +1,18 @@
+"Se eu colocar uma IA no WhatsApp da oficina, onde vão parar os dados dos meus clientes?"
+
+É uma pergunta justa. No WhatsApp da oficina chegam nome, telefone, carro e o histórico de cada serviço. Antes de colocar qualquer coisa no meio dessa conversa, você precisa saber como ela é tratada.
+
+Como o XCardon funciona:
+→ Usa a API oficial do WhatsApp Business, no número que você já usa
+→ Não precisa deixar celular nem computador ligado
+→ Os dados são tratados conforme a LGPD
+→ Responde só com os serviços, preços e horários que você cadastrou, sem inventar
+→ Passa para a equipe, com o resumo da conversa, o que precisa de uma pessoa
+
+E enquanto você está com a mão na graxa, ele atende 24 horas e agenda a revisão só nos horários livres. 🔧
+
+Planos a partir de R$ 97/mês (Essencial), sem fidelidade.
+
+Teste no xcardon.com.br
+
+#oficinamecanica #mecanica #autocenter #funilaria #atendimentowhatsapp #agendamentoonline #lgpd #pequenosnegocios

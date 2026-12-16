@@ -1,0 +1,26 @@
+{
+  "slides": [
+    {
+      "type": "capa",
+      "kicker": "OFICINAS MECÂNICAS",
+      "title": "Placa, telefone, nome do cliente... **onde vão parar esses dados?**",
+      "subtitle": "Uma dúvida justa de quem pensa em colocar um atendente virtual no WhatsApp da oficina."
+    },
+    {
+      "type": "lista",
+      "title": "Como o XCardon **cuida da sua conversa**",
+      "items": [
+        "Usa a API oficial do WhatsApp Business, no número que você já usa",
+        "Não precisa deixar celular nem computador ligado",
+        "Dados tratados conforme a LGPD",
+        "Responde só com os serviços, preços e horários que você cadastrou",
+        "Passa para a equipe, com resumo, o que precisa de uma pessoa"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Planos a partir de **R$ 97/mês**. Sem fidelidade.",
+      "body": "Atendimento 24 horas, com agendamento de revisão só nos horários livres."
+    }
+  ]
+}
