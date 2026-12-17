@@ -1,0 +1,34 @@
+{
+  "scenes": [
+    {
+      "type": "gancho",
+      "kicker": "ESCRITÓRIOS",
+      "title": "O cliente desmarcou a reunião às 22h. **Quem liberou o horário?**",
+      "subtitle": "Veja o XCardon em ação no seu WhatsApp."
+    },
+    {
+      "type": "conversa",
+      "title": "Cancelou? **O horário volta para a agenda.**",
+      "messages": [
+        {"from": "cliente", "text": "Boa noite! Preciso cancelar a reunião de amanhã às 10h."},
+        {"from": "xcardon", "text": "Boa noite! Reunião cancelada. Quer remarcar? Tenho sexta às 14h ou 16h."},
+        {"from": "cliente", "text": "Sexta às 16h, por favor."},
+        {"from": "xcardon", "text": "Pronto! Reunião remarcada para sexta às 16h."}
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "Sem ninguém do escritório **parar o que está fazendo**:",
+      "items": [
+        "Cancela e libera o horário",
+        "Oferece só horários livres",
+        "Tudo aparece no seu painel"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp atendendo **24h**, até depois do expediente.",
+      "body": "No número que você já usa. Sem fidelidade."
+    }
+  ]
+}
