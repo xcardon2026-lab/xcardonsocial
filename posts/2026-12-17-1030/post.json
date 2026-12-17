@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "LOJAS", "title": "Loja cheia no balcão. **WhatsApp lotado no celular.**", "subtitle": "Dezembro é o mês em que mais gente pergunta antes de sair de casa. E é quando você menos tem tempo de responder."},
+    {"type": "texto", "title": "O cliente de fim de ano **não espera**", "body": "Ele quer saber se a loja está aberta, até que horas, onde fica e como pode pagar.\n\nSe a resposta demora, ele vai para a próxima loja da lista.\n\nE você estava ali, atendendo quem já estava dentro da loja."},
+    {"type": "lista", "title": "O que **mais chega** no WhatsApp em dezembro", "items": ["Vocês abrem domingo? Até que horas?", "Quanto custa esse produto?", "Qual é o endereço?", "Aceitam cartão? Parcelam?", "Mensagens à noite, depois que a loja fechou"]},
+    {"type": "lista", "title": "O XCardon **responde por você**", "items": ["Atende 24 horas, em menos de 10 segundos", "Usa só os preços, horários e informações que você cadastrou", "Junta mensagens picadas numa resposta só", "O que precisa de uma pessoa vai para a sua equipe, com resumo"]},
+    {"type": "cta", "title": "Você cuida do balcão. **O WhatsApp não fica esperando.**", "body": "Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
