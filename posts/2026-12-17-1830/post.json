@@ -1,0 +1,26 @@
+{
+  "slides": [
+    {
+      "type": "capa",
+      "kicker": "ACADEMIAS",
+      "title": "Janeiro vem aí. **Quem vai responder quem quer se matricular?**",
+      "subtitle": "Muita gente decide começar a treinar na virada do ano. E pergunta pelo WhatsApp, a qualquer hora."
+    },
+    {
+      "type": "lista",
+      "title": "O que o XCardon **faz pela sua academia**",
+      "items": [
+        "Responde 24 horas, em menos de 10 segundos",
+        "Passa planos, valores e horários que você cadastrou",
+        "Agenda a aula experimental só nos horários livres",
+        "Pedido de desconto vai para você, com resumo da conversa",
+        "Funciona no número que você já usa"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Planos a partir de **R$ 97/mês**. Sem fidelidade.",
+      "body": "Comece o ano com o WhatsApp atendendo enquanto você cuida dos alunos no salão de treino."
+    }
+  ]
+}
