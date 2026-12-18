@@ -1,0 +1,26 @@
+{
+  "slides": [
+    {
+      "type": "capa",
+      "kicker": "BARBEARIAS",
+      "title": "Todo mundo quer cortar antes do Réveillon. **Sua agenda aguenta?**",
+      "subtitle": "Na reta final do ano, o WhatsApp da barbearia não para. E você está com a máquina na mão."
+    },
+    {
+      "type": "lista",
+      "title": "O que o XCardon **faz na corrida de fim de ano**",
+      "items": [
+        "Responde 24 horas, em menos de 10 segundos",
+        "Oferece só os horários livres, sem marcar dois no mesmo",
+        "Coleta nome, serviço e dia e já agenda",
+        "Cliente que desmarca pode remarcar ali mesmo",
+        "Pedido de desconto vai para você, com resumo"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Planos a partir de **R$ 97/mês**. Sem fidelidade.",
+      "body": "Feche o ano com a cadeira cheia e o WhatsApp atendendo sozinho."
+    }
+  ]
+}
