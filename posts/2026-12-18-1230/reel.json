@@ -1,0 +1,46 @@
+{
+  "scenes": [
+    {
+      "type": "gancho",
+      "kicker": "IMOBILIÁRIAS",
+      "title": "Sábado, 21h. O interessado quer **visitar o imóvel**.",
+      "subtitle": "Veja o XCardon em ação no seu WhatsApp."
+    },
+    {
+      "type": "conversa",
+      "title": "Pediu visita? **Já sai com dia e hora.**",
+      "messages": [
+        {
+          "from": "cliente",
+          "text": "Boa noite! Dá para visitar o apê de 2 quartos?"
+        },
+        {
+          "from": "xcardon",
+          "text": "Boa noite! Dá sim. Segunda às 10h ou terça às 15h?"
+        },
+        {
+          "from": "cliente",
+          "text": "Terça às 15h. Sou a Carla."
+        },
+        {
+          "from": "xcardon",
+          "text": "Pronto, Carla! Visita marcada para terça às 15h."
+        }
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "Sem o corretor **largar o que está fazendo**:",
+      "items": [
+        "Responde em segundos",
+        "Oferece só horários livres",
+        "A visita vai para o painel"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp atendendo **24h**, até no fim de ano.",
+      "body": "No número que você já usa. Sem fidelidade."
+    }
+  ]
+}
