@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "PET SHOPS", "title": "Todo tutor quer o pet **cheiroso para o Natal.**", "subtitle": "E quase todos mandam mensagem na mesma semana, pedindo o mesmo horário."},
+    {"type": "texto", "title": "A semana antes das festas **é assim**", "body": "O WhatsApp não para: banho, tosa, preço, horário.\n\nVocê está com o secador na mão e o celular vibrando no balcão.\n\nQuando consegue responder, o tutor já marcou em outro lugar."},
+    {"type": "lista", "title": "O que **mais chega** no WhatsApp do pet shop", "items": ["Tem horário para banho no sábado?", "Quanto fica a tosa para porte médio?", "Até que horas vocês abrem na véspera?", "Dá para encaixar mais um amanhã?", "Mensagens à noite, depois que a loja fechou"]},
+    {"type": "lista", "title": "O XCardon **agenda por você**", "items": ["Coleta nome, serviço e dia", "Oferece só os horários livres e evita marcar dois pets no mesmo horário", "Responde 24 horas, com os preços que você cadastrou", "Permite remarcar e cancelar pelo WhatsApp", "O que precisa de uma pessoa vai para a sua equipe, com resumo"]},
+    {"type": "cta", "title": "Você cuida dos pets. **O WhatsApp cuida da agenda.**", "body": "Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
