@@ -1,0 +1,26 @@
+{
+  "slides": [
+    {
+      "type": "capa",
+      "kicker": "ESTÚDIOS",
+      "title": "\"Quanto fica o pacote de janeiro?\" **E se a IA inventar o preço?**",
+      "subtitle": "Fim de ano, estúdio cheio e o WhatsApp lotado de perguntas sobre sessões, pacotes e horários."
+    },
+    {
+      "type": "lista",
+      "title": "O XCardon **não inventa**. Ele responde com o que você cadastrou.",
+      "items": [
+        "Preços e serviços só da sua tabela cadastrada",
+        "Assunto novo que ele não sabe vai para a equipe",
+        "Pedido de desconto chega para você, com resumo",
+        "Agenda a sessão oferecendo só horários livres",
+        "Tom do seu jeito: formal ou descontraído"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Planos a partir de **R$ 97/mês**. Sem fidelidade.",
+      "body": "Comece janeiro com o WhatsApp do estúdio atendendo 24h."
+    }
+  ]
+}
