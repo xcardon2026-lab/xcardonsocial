@@ -1,0 +1,34 @@
+{
+  "scenes": [
+    {
+      "type": "gancho",
+      "kicker": "CLÍNICAS",
+      "title": "Clínica em recesso. O paciente quer **marcar consulta**.",
+      "subtitle": "O XCardon em ação no seu WhatsApp."
+    },
+    {
+      "type": "conversa",
+      "title": "Recesso? **A agenda de janeiro já enche.**",
+      "messages": [
+        {"from": "cliente", "text": "Oi! Vocês atendem entre o Natal e o Ano Novo?"},
+        {"from": "xcardon", "text": "Estamos em recesso até 01/01. Em janeiro, tenho dia 05 às 9h ou 06 às 10h."},
+        {"from": "cliente", "text": "Dia 05 às 9h. Sou o Paulo."},
+        {"from": "xcardon", "text": "Pronto, Paulo! Consulta marcada para 05/01 às 9h."}
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "Sem a recepção **parar o atendimento**:",
+      "items": [
+        "Informa o horário do recesso",
+        "Oferece só horários livres",
+        "A consulta vai para o painel"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp atendendo **24h**, até no recesso.",
+      "body": "No número que você já usa. Sem fidelidade."
+    }
+  ]
+}
