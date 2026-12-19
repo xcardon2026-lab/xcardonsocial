@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "RESTAURANTES E DELIVERYS", "title": "\"Abre no dia 24?\" **\"E no dia 31?\"**", "subtitle": "Nas festas, a mesma pergunta chega dezenas de vezes por dia. E quase sempre no meio do movimento."},
+    {"type": "texto", "title": "O fim de ano **é assim**", "body": "Cozinha a todo vapor, salão cheio, entregador saindo.\n\nE o WhatsApp pedindo horário das festas, cardápio, reserva para a família.\n\nQuando alguém consegue responder, o cliente já escolheu outro lugar."},
+    {"type": "lista", "title": "O que **mais chega** no WhatsApp nesta época", "items": ["Vocês abrem no Natal e no Réveillon?", "Até que horas fica aberto no dia 24?", "Tem mesa para 8 pessoas no sábado?", "Qual a taxa de entrega para o meu bairro?", "Mensagens depois que a cozinha já fechou"]},
+    {"type": "lista", "title": "O XCardon **responde por você**", "items": ["Horários, cardápio, preços e endereço que você cadastrou", "Taxa e área de entrega, sem inventar valor", "Agenda reservas oferecendo só os horários livres", "Atende 24 horas, em menos de 10 segundos", "O que precisa de uma pessoa vai para a sua equipe, com resumo"]},
+    {"type": "cta", "title": "Você cuida da cozinha. **O WhatsApp cuida das perguntas.**", "body": "Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
