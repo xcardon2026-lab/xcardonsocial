@@ -1,0 +1,26 @@
+{
+  "slides": [
+    {
+      "type": "capa",
+      "kicker": "PEQUENOS NEGÓCIOS",
+      "title": "Dia 25 e dia 1º o negócio fecha. **O WhatsApp não para.**",
+      "subtitle": "Cliente pergunta horário das festas, preço e quer marcar para janeiro, mesmo com você de folga."
+    },
+    {
+      "type": "lista",
+      "title": "Enquanto você aproveita as festas, o **XCardon**:",
+      "items": [
+        "Responde 24h, em menos de 10 segundos",
+        "Informa horários, preços e serviços que você cadastrou",
+        "Agenda janeiro oferecendo só horários livres",
+        "Passa para a equipe o que pede uma pessoa, com resumo",
+        "Usa o número que você já tem, sem celular ligado"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Planos a partir de **R$ 97/mês**. Sem fidelidade.",
+      "body": "Feche o ano tranquilo e comece janeiro com a agenda andando."
+    }
+  ]
+}
