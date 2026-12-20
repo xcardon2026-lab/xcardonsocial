@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "OFICINAS MECÂNICAS", "title": "Todo mundo quer **revisar o carro** antes de pegar a estrada.", "subtitle": "E os pedidos de horário chegam quando você está debaixo de um carro."},
+    {"type": "texto", "title": "Dezembro na oficina **é assim**", "body": "Elevador ocupado, carro esperando peça, cliente no balcão.\n\nE o WhatsApp apitando: \"Tem horário para revisão antes do dia 26?\"\n\nQuando você lava a mão para responder, o cliente já marcou em outro lugar."},
+    {"type": "lista", "title": "O que **mais chega** antes das viagens", "items": ["Tem horário para revisão esta semana?", "Quanto fica a troca de óleo e filtro?", "Vocês fazem alinhamento e balanceamento?", "Até que dia abrem antes do Natal?", "Mensagens à noite e no domingo"]},
+    {"type": "lista", "title": "O XCardon **atende por você**", "items": ["Responde serviços, preços e horários que você cadastrou", "Agenda a revisão oferecendo só os horários livres", "Evita dois carros marcados no mesmo horário", "Atende 24 horas, em menos de 10 segundos", "Orçamento fora da tabela vai para você, com resumo"]},
+    {"type": "cta", "title": "Você cuida do carro. **O WhatsApp cuida da agenda.**", "body": "Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
