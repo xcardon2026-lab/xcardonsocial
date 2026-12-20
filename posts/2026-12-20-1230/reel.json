@@ -1,0 +1,46 @@
+{
+  "scenes": [
+    {
+      "type": "gancho",
+      "kicker": "LOJAS",
+      "title": "Ganhou presente e quer **trocar**. Quem responde?",
+      "subtitle": "O XCardon em ação no seu WhatsApp."
+    },
+    {
+      "type": "conversa",
+      "title": "Troca de Natal **sem fila no WhatsApp.**",
+      "messages": [
+        {
+          "from": "cliente",
+          "text": "Oi! Ganhei uma blusa e ficou pequena. Posso trocar?"
+        },
+        {
+          "from": "xcardon",
+          "text": "Pode sim! Trocas em até 30 dias com etiqueta. Abrimos dia 26, das 9h às 18h."
+        },
+        {
+          "from": "cliente",
+          "text": "Separa uma M pra mim?"
+        },
+        {
+          "from": "xcardon",
+          "text": "Vou passar para a equipe conferir. Já te respondem aqui."
+        }
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "Sem a equipe **largar o balcão**:",
+      "items": [
+        "Responde com a política cadastrada",
+        "Informa o horário das festas",
+        "Passa para a equipe com resumo"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp atendendo **24h**, até no pós-Natal.",
+      "body": "No número que você já usa. Sem fidelidade."
+    }
+  ]
+}
