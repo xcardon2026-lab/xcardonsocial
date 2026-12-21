@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "ESCRITÓRIOS", "title": "Ele perguntou o preço às 21h. **Ninguém respondeu.**", "subtitle": "Em janeiro, ele fechou com o escritório que respondeu primeiro."},
+    {"type": "texto", "title": "Fim de ano no escritório **é assim**", "body": "Fechamento, prazos, cliente ligando, reunião atrás de reunião.\n\nE no WhatsApp: \"Quanto custa para abrir uma empresa?\", \"Vocês atendem MEI?\"\n\nQuem pergunta preço e não recebe resposta não espera. Pergunta para o próximo."},
+    {"type": "lista", "title": "O que **mais chega** nessa época", "items": ["Quanto custa o serviço?", "Vocês atendem o meu tipo de empresa?", "Até quando o escritório abre em dezembro?", "Dá para marcar uma reunião em janeiro?", "Mensagens à noite e no fim de semana"]},
+    {"type": "lista", "title": "O XCardon **responde por você**", "items": ["Responde serviços e preços que você cadastrou", "Informa os horários do escritório nas festas", "Agenda a reunião só nos horários livres", "Atende 24 horas, em menos de 10 segundos", "Proposta sob medida vai para a equipe, com resumo"]},
+    {"type": "cta", "title": "Quem pergunta preço **merece resposta na hora.**", "body": "Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
