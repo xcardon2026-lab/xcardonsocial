@@ -1,0 +1,7 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "PET SHOPS", "title": "\"Meu cliente prefere falar com gente.\" **E vai continuar falando.**", "subtitle": "O atendente virtual cuida das perguntas repetidas. Sua equipe cuida do que pede uma pessoa."},
+    {"type": "lista", "title": "Como fica no **seu pet shop** nas festas", "items": ["Preço de banho e tosa: resposta na hora, com a tabela que você cadastrou", "Horário de fim de ano e agenda antes da viagem, só nos horários livres", "Dúvida sobre o pet, reclamação ou desconto vai para a equipe, com resumo", "No painel, você vê tudo e liga ou desliga o atendente quando quiser"]},
+    {"type": "cta", "title": "Menos tempo no celular. **Mais tempo com os pets.**", "body": "Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
