@@ -1,0 +1,46 @@
+{
+  "scenes": [
+    {
+      "type": "gancho",
+      "kicker": "ACADEMIAS",
+      "title": "Promessa de Ano Novo: **voltar a treinar**. Quem responde?",
+      "subtitle": "O XCardon em ação no seu WhatsApp."
+    },
+    {
+      "type": "conversa",
+      "title": "Aula experimental **marcada às 23h.**",
+      "messages": [
+        {
+          "from": "cliente",
+          "text": "Oi! Quero voltar a treinar em janeiro. Tem aula experimental?"
+        },
+        {
+          "from": "xcardon",
+          "text": "Tem sim! Dia 5 às 7h ou às 19h. Qual prefere?"
+        },
+        {
+          "from": "cliente",
+          "text": "19h! Tem desconto?"
+        },
+        {
+          "from": "xcardon",
+          "text": "Marcado! O desconto passo para a equipe, já te respondem."
+        }
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "Enquanto você **dá aula**:",
+      "items": [
+        "Agenda só horários livres",
+        "Responde a qualquer hora",
+        "Passa desconto para a equipe"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp atendendo **24h**, até na virada do ano.",
+      "body": "No número que você já usa. Sem fidelidade."
+    }
+  ]
+}
