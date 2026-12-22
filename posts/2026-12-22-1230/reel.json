@@ -1,0 +1,34 @@
+{
+  "scenes": [
+    {
+      "type": "gancho",
+      "kicker": "BARBEARIAS",
+      "title": "23h: **\"Tem horário antes do Natal?\"** Quem responde?",
+      "subtitle": "O XCardon em ação no seu WhatsApp."
+    },
+    {
+      "type": "conversa",
+      "title": "Corte marcado **com a barbearia fechada.**",
+      "messages": [
+        {"from": "cliente", "text": "Boa noite! Tem horário pra cortar antes do Natal?"},
+        {"from": "xcardon", "text": "Boa noite! Tem sim: dia 23 às 10h ou dia 24 às 9h. Qual prefere?"},
+        {"from": "cliente", "text": "Dia 24 às 9h, corte e barba. É o Rafael."},
+        {"from": "xcardon", "text": "Marcado, Rafael! Corte e barba dia 24 às 9h. Até lá!"}
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "Enquanto você **descansa**:",
+      "items": [
+        "Responde em menos de 10 segundos",
+        "Oferece só horários livres",
+        "Sem duplo agendamento"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp atendendo e agendando **24h**.",
+      "body": "No número que você já usa. Sem fidelidade."
+    }
+  ]
+}
