@@ -1,0 +1,8 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "RESTAURANTES E DELIVERYS", "title": "Atendente virtual no restaurante: **o que ele faz e o que fica com a sua equipe**", "subtitle": "Antes de decidir, veja a divisão do trabalho na semana das festas."},
+    {"type": "lista", "title": "O que o XCardon **responde sozinho**", "items": ["Cardápio e preços que você cadastrou", "Horário de funcionamento nas festas e endereço", "Taxa e área de entrega cadastradas", "Reservas de mesa, só nos horários livres, 24h"]},
+    {"type": "lista", "title": "O que vai para a **sua equipe**", "items": ["Reclamação, com resumo da conversa", "Pedido de desconto ou condição especial", "Assunto que não está cadastrado: ele passa em vez de inventar", "Quem pedir para falar com uma pessoa"]},
+    {"type": "cta", "title": "Sua equipe no salão. **O WhatsApp respondendo.**", "body": "Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
