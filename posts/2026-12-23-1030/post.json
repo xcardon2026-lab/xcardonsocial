@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "CLÍNICAS E CONSULTÓRIOS", "title": "O paciente desmarcou 1 hora antes. **O horário ficou vazio.**", "subtitle": "Fim de ano, viagem marcada, e a consulta fica para depois."},
+    {"type": "texto", "title": "Por que o paciente **não avisa antes**", "body": "Ele lembra da consulta às 22h, quando a recepção já fechou.\n\nPensa em ligar no dia seguinte. Esquece. Ou liga e a linha está ocupada.\n\nResultado: avisa em cima da hora, ou nem avisa. E o horário que outro paciente queria fica vazio."},
+    {"type": "lista", "title": "Como **facilitar** a remarcação", "items": ["Deixe o paciente desmarcar a qualquer hora, sem precisar ligar", "Ofereça na hora novos horários livres", "Libere o horário cancelado na agenda", "Nunca marque dois pacientes no mesmo horário", "Deixe com a recepção o que pede uma pessoa"]},
+    {"type": "lista", "title": "O XCardon **faz isso no seu WhatsApp**", "items": ["Cancela e remarca pela conversa, 24 horas", "Oferece só os horários livres", "Evita duplo agendamento", "Reconhece o paciente que já é da casa", "Assunto novo vai para a equipe, com resumo"]},
+    {"type": "cta", "title": "Desmarcar fica fácil. **Remarcar também.**", "body": "Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
