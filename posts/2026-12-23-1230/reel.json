@@ -1,0 +1,46 @@
+{
+  "scenes": [
+    {
+      "type": "gancho",
+      "kicker": "ESTÚDIOS",
+      "title": "\"Quanto é a limpeza de pele?\" **E você no meio do atendimento.**",
+      "subtitle": "O XCardon em ação no seu WhatsApp."
+    },
+    {
+      "type": "conversa",
+      "title": "Preço **da sua tabela**, na hora.",
+      "messages": [
+        {
+          "from": "cliente",
+          "text": "Oi! Quanto é a limpeza de pele? Queria antes do Réveillon."
+        },
+        {
+          "from": "xcardon",
+          "text": "Oi! É R$ 150. Tenho dia 29 às 14h ou dia 30 às 10h."
+        },
+        {
+          "from": "cliente",
+          "text": "Dia 30 às 10h. Sou a Camila."
+        },
+        {
+          "from": "xcardon",
+          "text": "Marcado, Camila! Dia 30 às 10h."
+        }
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "Sem você **largar o atendimento**:",
+      "items": [
+        "Responde com o preço cadastrado",
+        "Não inventa valor nem serviço",
+        "Oferece só horários livres"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp atendendo e agendando **24h**.",
+      "body": "No número que você já usa. Sem fidelidade."
+    }
+  ]
+}
