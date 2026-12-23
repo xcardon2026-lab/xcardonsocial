@@ -1,0 +1,8 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "OFICINAS MECÂNICAS", "title": "Atendente virtual na oficina? **Sem trocar de número.**", "subtitle": "O XCardon atende no WhatsApp Business que seus clientes já têm salvo."},
+    {"type": "texto", "title": "Seu número já está **com o cliente**", "body": "Está no cartão, no adesivo do vidro, na conversa da última revisão.\n\nTrocar de número para automatizar o atendimento é arriscar perder quem já confia na sua oficina."},
+    {"type": "lista", "title": "Como fica na **sua oficina**", "items": ["Usa o número atual do WhatsApp Business", "Não precisa deixar celular ou computador ligado", "Responde 24h com os serviços e preços que você cadastrou", "Agenda revisão só nos horários livres", "Desconto, reclamação ou assunto novo vai para você, com resumo"]},
+    {"type": "cta", "title": "O número de sempre. **Atendendo 24h.**", "body": "Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
