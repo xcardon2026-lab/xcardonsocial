@@ -1,0 +1,8 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "LOJAS", "title": "A loja fecha mais cedo hoje. **O WhatsApp não para.**", "subtitle": "Véspera de Natal, feriado de 25: as perguntas chegam quando a porta já está fechada."},
+    {"type": "texto", "title": "As mensagens que chegam **fora do horário**", "body": "\"Vocês abrem amanhã?\"\n\"Até que horas fica aberto no dia 26?\"\n\"Dá pra trocar o presente?\"\n\nSe ninguém responde, o cliente pergunta na loja do lado."},
+    {"type": "lista", "title": "Com o XCardon **atendendo 24h**", "items": ["Informa o horário das festas que você cadastrou", "Responde endereço, preços e formas de pagamento cadastrados", "Explica a sua política de troca", "Não inventa preço nem produto", "Reclamação, desconto ou assunto novo vai para a equipe, com resumo"]},
+    {"type": "cta", "title": "Loja fechada, **cliente respondido.**", "body": "Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
