@@ -1,0 +1,8 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "ACADEMIAS", "title": "Atendente virtual vai deixar sua academia **com cara de robô?**", "subtitle": "Só se você quiser. O tom quem escolhe é você."},
+    {"type": "conversa", "title": "No **tom da sua academia**", "messages": [{"from": "cliente", "text": "Opa! Quero voltar a treinar em janeiro, como funciona?"}, {"from": "xcardon", "text": "Bora voltar com tudo! Temos musculação e funcional. Quer agendar uma aula experimental?"}, {"from": "cliente", "text": "Quero! Pode ser à noite?"}, {"from": "xcardon", "text": "Tenho terça às 19h ou quinta às 20h. Qual fica melhor?"}]},
+    {"type": "lista", "title": "Você configura, **ele segue**", "items": ["Tom formal ou descontraído, com ou sem emoji", "Responde só com planos, horários e valores que você cadastrou", "Agenda aula experimental só nos horários livres", "Reconhece quem já é aluno", "Desconto, reclamação ou assunto novo vai para a equipe, com resumo"]},
+    {"type": "cta", "title": "Do jeito da sua academia. **Atendendo 24h.**", "body": "Planos a partir de R$ 97/mês, sem fidelidade."}
+  ]
+}
