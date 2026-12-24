@@ -1,0 +1,34 @@
+{
+  "scenes": [
+    {
+      "type": "gancho",
+      "kicker": "ESCRITÓRIOS",
+      "title": "Véspera de Natal: \"Dá para **passar a reunião** para janeiro?\"",
+      "subtitle": "O XCardon em ação no seu WhatsApp."
+    },
+    {
+      "type": "conversa",
+      "title": "Remarcar **sem ligação**.",
+      "messages": [
+        {"from": "cliente", "text": "Oi! Não consigo ir na reunião do dia 28. Dá para passar para janeiro?"},
+        {"from": "xcardon", "text": "Claro! Tenho dia 5 às 9h ou dia 6 às 15h."},
+        {"from": "cliente", "text": "Dia 6 às 15h."},
+        {"from": "xcardon", "text": "Remarcado para dia 6 às 15h. O dia 28 ficou livre."}
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "Enquanto você **fecha o ano**:",
+      "items": [
+        "Remarca e cancela pela conversa",
+        "Oferece só horários livres",
+        "Sem duplo agendamento"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp atendendo e agendando **24h**.",
+      "body": "No número que você já usa. Sem fidelidade."
+    }
+  ]
+}
