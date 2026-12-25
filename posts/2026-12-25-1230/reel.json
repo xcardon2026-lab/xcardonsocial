@@ -1,0 +1,30 @@
+{
+  "scenes": [
+    {
+      "type": "gancho",
+      "kicker": "IMOBILIÁRIAS",
+      "title": "Seu atendente virtual fala **do seu jeito**.",
+      "subtitle": "Formal ou descontraído. Você escolhe."
+    },
+    {
+      "type": "conversa",
+      "title": "No tom **descontraído**:",
+      "messages": [
+        {"from": "cliente", "text": "Oi! Vi o anúncio do apê de 2 quartos. Dá para visitar?"},
+        {"from": "xcardon", "text": "Oi! Dá sim! Tenho dia 28 às 10h ou dia 29 às 16h. Qual fica melhor?"},
+        {"from": "cliente", "text": "Dia 29 às 16h."},
+        {"from": "xcardon", "text": "Fechado! Visita marcada para dia 29 às 16h."}
+      ]
+    },
+    {
+      "type": "texto",
+      "title": "Prefere **formal**?",
+      "body": "\"Boa tarde! Temos disponibilidade no dia 28 às 10h ou no dia 29 às 16h. Qual prefere?\" Com ou sem emoji, você configura."
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp atendendo e agendando **24h**.",
+      "body": "No número que você já usa. Sem fidelidade."
+    }
+  ]
+}
