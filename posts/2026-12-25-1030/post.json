@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "PET SHOPS", "title": "As 5 perguntas que **todo tutor faz** no seu WhatsApp", "subtitle": "E você responde todas elas, uma por uma, com o pet na mesa de tosa."},
+    {"type": "lista", "title": "Chegam **todo dia**:", "items": ["\"Quanto é o banho de um porte médio?\"", "\"Vocês abrem amanhã? Até que horas?\"", "\"Onde fica a loja?\"", "\"Faz tosa na tesoura? E hidratação?\"", "\"Aceita Pix? Parcela no cartão?\""]},
+    {"type": "texto", "title": "Sempre as mesmas. **Sempre na hora errada.**", "body": "No meio do banho, com a secadora ligada, ou com a loja já fechada.\n\nQuem fica sem resposta não espera: manda a mesma pergunta para outro pet shop."},
+    {"type": "lista", "title": "Com o XCardon, **o WhatsApp responde 24h**", "items": ["Preços, serviços, horário, endereço e formas de pagamento que você cadastrou", "Resposta em menos de 10 segundos", "Agenda o banho e a tosa só nos horários livres", "Não inventa preço nem serviço", "Reclamação, desconto ou assunto novo vai para a equipe, com resumo"]},
+    {"type": "cta", "title": "Você cuida do pet. **O WhatsApp cuida das perguntas.**", "body": "Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
