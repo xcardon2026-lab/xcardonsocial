@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "BARBEARIAS", "title": "Barbeiro sozinho ou equipe na cadeira: **qual plano é o seu?**", "subtitle": "Três planos do XCardon, todos mensais e sem fidelidade. Escolha pelo tamanho do seu atendimento."},
+    {"type": "lista", "title": "Você corta sozinho? **Essencial, R$ 97/mês**", "items": ["1 número de WhatsApp", "Até 1.000 conversas por mês", "Agendamento automático, só nos horários livres", "Transferência para você quando precisa de uma pessoa"]},
+    {"type": "lista", "title": "Tem vários barbeiros? **Profissional, R$ 197/mês**", "items": ["Tudo do Essencial", "Até 3.000 conversas por mês", "Profissionais e regras de agenda", "Avisos de transferência no WhatsApp da equipe", "Suporte prioritário"]},
+    {"type": "lista", "title": "Operação maior? **Empresa, R$ 397/mês**", "items": ["Tudo do Profissional", "Até 10.000 conversas por mês", "2 números de WhatsApp", "Setores com responsáveis por assunto", "Ajuda na configuração inicial"]},
+    {"type": "cta", "title": "Seu WhatsApp agendando **24h**, sem largar a máquina.", "body": "Todos os planos são mensais e sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
