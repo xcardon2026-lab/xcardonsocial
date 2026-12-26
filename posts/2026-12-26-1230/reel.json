@@ -1,0 +1,29 @@
+{
+  "scenes": [
+    {
+      "type": "gancho",
+      "kicker": "CLÍNICAS E CONSULTÓRIOS",
+      "title": "\"Faz um **desconto** na consulta?\"",
+      "subtitle": "A IA não inventa desconto. Passa para você."
+    },
+    {
+      "type": "conversa",
+      "title": "Na **clínica**, às 21h:",
+      "messages": [
+        {"from": "cliente", "text": "Oi! Quanto fica a avaliação? Tem desconto?"},
+        {"from": "xcardon", "text": "Oi! A avaliação é R$ 180, valor da tabela. Desconto quem decide é a equipe: já passei seu pedido para eles."},
+        {"from": "cliente", "text": "Ah, tá bom. Obrigada!"}
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "O que a **equipe** recebe:",
+      "items": ["Conversa transferida com resumo", "Aviso no painel em tempo real", "Preço só da sua tabela, sem inventar"]
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp atendendo e agendando **24h**.",
+      "body": "No número que você já usa. Sem fidelidade."
+    }
+  ]
+}

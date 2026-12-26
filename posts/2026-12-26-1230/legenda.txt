@@ -1,0 +1,19 @@
+"Faz um desconto na consulta?" Às 21h, ninguém da clínica está ali para responder.
+
+E quando a pergunta fica sem resposta até o dia seguinte, o paciente muitas vezes já procurou outro lugar.
+
+Na simulação do vídeo, o paciente pergunta o valor da avaliação e pede desconto. O XCardon responde com o preço que a clínica cadastrou, não inventa desconto nenhum e passa o pedido para a equipe, com o resumo da conversa.
+
+Quem decide o desconto é você. A IA só não deixa o paciente sem resposta.
+
+O que ele faz pela sua clínica ou consultório:
+• responde 24 horas com as informações que você cadastrou
+• transfere pedidos de desconto, reclamações e assuntos novos para a equipe, com resumo
+• mostra as conversas transferidas no painel em tempo real
+• agenda consultas só nos horários livres
+
+Funciona no número de WhatsApp Business que você já usa. Planos a partir de R$ 97/mês, sem fidelidade.
+
+Teste no xcardon.com.br
+
+#clinica #consultorio #clinicaodontologica #fisioterapia #secretariamedica #atendimentowhatsapp #agendamentoonline #pequenosnegocios
