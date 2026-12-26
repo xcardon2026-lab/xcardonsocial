@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "RESTAURANTES E DELIVERYS", "title": "Duas famílias. **A mesma mesa.** O mesmo horário.", "subtitle": "A reserva marcada duas vezes no meio do movimento de fim de ano."},
+    {"type": "lista", "title": "Como **acontece**:", "items": ["Um pedido de reserva chega no WhatsApp", "Outro chega pelo telefone, quase ao mesmo tempo", "Os dois anotam sem ver a agenda do outro", "No dia, as duas famílias chegam juntas"]},
+    {"type": "texto", "title": "E quem **paga a conta** é você.", "body": "Cliente esperando na porta, equipe sem graça e uma mesa que não dá para dividir.\n\nUma reserva anotada no lugar errado pode virar um cliente que não volta."},
+    {"type": "lista", "title": "Com o XCardon, **a reserva sai certa**", "items": ["Coleta nome, dia e horário pela conversa", "Oferece só os horários livres", "Evita duplo agendamento", "Responde cardápio, horário e endereço cadastrados, 24h", "O que pede uma pessoa vai para a equipe, com resumo"]},
+    {"type": "cta", "title": "Uma mesa, **uma reserva.**", "body": "Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
