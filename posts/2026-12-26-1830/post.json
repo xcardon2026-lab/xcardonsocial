@@ -1,0 +1,8 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "ESTÚDIOS", "title": "Seu estúdio **antes e depois** de um atendente 24h", "subtitle": "Tatuagem, estética ou pilates: o WhatsApp não para enquanto você atende."},
+    {"type": "lista", "title": "**Antes:** o WhatsApp esperando você terminar", "items": ["Mensagem chega no meio da sessão e fica sem resposta", "Pergunta de preço à noite só é vista no dia seguinte", "Agenda no caderno e risco de marcar dois no mesmo horário", "Remarcar vira uma troca de mensagens sem fim"]},
+    {"type": "lista", "title": "**Depois:** o XCardon atende por você", "items": ["Responde 24h, em menos de 10 segundos", "Usa só os preços e serviços que você cadastrou", "Agenda só nos horários livres, sem duplo agendamento", "Remarca e cancela direto na conversa", "Desconto e assunto novo vão para você, com resumo"]},
+    {"type": "cta", "title": "Você atende o cliente da maca. **O XCardon atende o do WhatsApp.**", "body": "Planos a partir de R$ 97/mês, mensais e sem fidelidade."}
+  ]
+}
