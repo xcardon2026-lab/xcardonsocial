@@ -1,0 +1,30 @@
+{
+  "scenes": [
+    {
+      "type": "gancho",
+      "kicker": "LOJAS",
+      "title": "\"Oi\". \"Abre hoje?\". \"Aceita Pix?\"",
+      "subtitle": "Três mensagens picadas. **Uma** resposta só."
+    },
+    {
+      "type": "conversa",
+      "title": "Na **loja**, domingo de manhã:",
+      "messages": [
+        {"from": "cliente", "text": "Oi"},
+        {"from": "cliente", "text": "Vcs abrem hj?"},
+        {"from": "cliente", "text": "Aceita Pix?"},
+        {"from": "xcardon", "text": "Oi! Hoje abrimos das 10h às 16h e aceitamos Pix e cartão. Quer o endereço?"}
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "O que o **XCardon** faz:",
+      "items": ["Junta mensagens curtas numa resposta", "Responde só com o que você cadastrou", "Atende 24h, em menos de 10 segundos"]
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp atendendo **24h**.",
+      "body": "No número que você já usa. Sem fidelidade."
+    }
+  ]
+}
