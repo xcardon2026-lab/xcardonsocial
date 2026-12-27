@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "OFICINAS MECÂNICAS", "title": "\"Quanto fica a troca de óleo?\" **E o cliente sumiu.**", "subtitle": "A pergunta chegou enquanto você estava embaixo do carro."},
+    {"type": "lista", "title": "Como **acontece**:", "items": ["Cliente pergunta o preço no WhatsApp", "Você está com a mão na graxa", "A resposta sai só horas depois", "Ele já levou o carro em outra oficina"]},
+    {"type": "texto", "title": "Quem pergunta preço **está decidindo agora.**", "body": "Ele não vai esperar o fim do serviço para saber quanto custa.\n\nCada pergunta sem resposta pode ser um carro a menos no elevador."},
+    {"type": "lista", "title": "Com o XCardon, **ninguém fica no vácuo**", "items": ["Responde em menos de 10 segundos, 24h", "Usa só os preços e serviços que você cadastrou", "Não inventa valor", "Já oferece os horários livres para trazer o carro", "Desconto ou assunto novo vai para você, com resumo"]},
+    {"type": "cta", "title": "Pergunta respondida, **carro na oficina.**", "body": "Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
