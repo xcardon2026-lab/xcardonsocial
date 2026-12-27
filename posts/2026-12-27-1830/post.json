@@ -1,0 +1,36 @@
+{
+  "slides": [
+    {
+      "type": "capa",
+      "kicker": "PEQUENOS NEGÓCIOS",
+      "title": "Antes de janeiro: seu negócio precisa de um **atendente virtual**?",
+      "subtitle": "Faça o checklist em 1 minuto e comece o ano sabendo a resposta."
+    },
+    {
+      "type": "lista",
+      "title": "Marque o que **acontece aí**",
+      "items": [
+        "Você para o serviço para responder \"quanto custa?\"",
+        "Mensagem da noite e do domingo fica para depois",
+        "Cliente pergunta, demora a receber resposta e some",
+        "As mesmas perguntas chegam várias vezes por dia",
+        "Horário marcado duas vezes na mesma hora"
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "Marcou 2 ou mais? O **XCardon** resolve",
+      "items": [
+        "Responde 24h, em menos de 10 segundos",
+        "Usa só os preços, horários e serviços que você cadastrou",
+        "Agenda apenas nos horários livres, sem duplo agendamento",
+        "Passa para a sua equipe o que pede uma pessoa, com resumo"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Comece 2027 com o WhatsApp **atendendo e agendando 24h**.",
+      "body": "No número que você já usa. Planos a partir de R$ 97/mês, sem fidelidade."
+    }
+  ]
+}
