@@ -1,0 +1,8 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "PET SHOPS", "title": "Testar um atendente no WhatsApp **sem ficar preso a contrato**", "subtitle": "Plano mensal, sem fidelidade. Não serviu para o seu pet shop? Cancela quando quiser."},
+    {"type": "lista", "title": "O que o XCardon faz **no seu pet shop**", "items": ["Responde 24h, em menos de 10 segundos", "Passa preço de banho e tosa só como você cadastrou", "Agenda nome, serviço e dia, só nos horários livres", "Remarca e cancela direto na conversa", "Reclamação e desconto vão para você, com resumo"]},
+    {"type": "lista", "title": "Planos **mensais**, sem fidelidade", "items": ["Essencial: R$ 97/mês, até 1.000 conversas", "Profissional: R$ 197/mês, até 3.000 conversas", "Empresa: R$ 397/mês, até 10.000 conversas e 2 números", "Sem fidelidade: cancela quando quiser"]},
+    {"type": "cta", "title": "Você cuida dos pets. **O XCardon cuida do WhatsApp.**", "body": "Funciona no número de WhatsApp Business que você já usa."}
+  ]
+}
