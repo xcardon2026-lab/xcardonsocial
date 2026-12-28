@@ -1,0 +1,42 @@
+{
+  "scenes": [
+    {
+      "type": "gancho",
+      "kicker": "ACADEMIAS",
+      "title": "Aluno reclamando no WhatsApp às **6h da manhã**. Quem responde?",
+      "subtitle": "Veja o XCardon em ação."
+    },
+    {
+      "type": "conversa",
+      "title": "Reclamação? **Vai para a equipe.**",
+      "messages": [
+        {
+          "from": "cliente",
+          "text": "Bom dia. Cheguei pra aula das 6h e a sala estava fechada."
+        },
+        {
+          "from": "xcardon",
+          "text": "Bom dia! Sinto muito. Vou passar agora para a nossa equipe."
+        },
+        {
+          "from": "xcardon",
+          "text": "Já enviei o resumo da sua mensagem. O responsável te responde por aqui."
+        }
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "O que o XCardon **faz**",
+      "items": [
+        "Responde na hora, 24h",
+        "Não inventa desculpa",
+        "Passa para a equipe com resumo"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp atendendo **24h**, sem você parar o treino.",
+      "body": "No número que você já usa. Sem fidelidade."
+    }
+  ]
+}
