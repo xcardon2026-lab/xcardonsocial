@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "ESCRITÓRIOS", "title": "Agenda no caderno: **quem marcou a reunião das 15h?**", "subtitle": "Contabilidade, advocacia, serviços: a agenda não pode depender de quem leu a mensagem."},
+    {"type": "lista", "title": "No caderno, **acontece assim**:", "items": ["Cliente pede horário no WhatsApp e alguém anota depois", "Dois clientes marcados no mesmo horário", "Remarcar vira um vai e volta de mensagens", "Pedido que chega à noite só é visto no dia seguinte"]},
+    {"type": "texto", "title": "O problema não é o caderno. **É depender de alguém parar para anotar.**", "body": "Enquanto você atende um cliente na mesa, outro espera resposta no WhatsApp.\n\nE cada anotação feita na correria é uma chance de erro."},
+    {"type": "lista", "title": "Com o XCardon, **a agenda se organiza sozinha**", "items": ["Coleta nome, serviço e dia na conversa", "Oferece só os horários livres", "Evita duplo agendamento", "O cliente remarca ou cancela pelo WhatsApp", "Você acompanha tudo no painel, em tempo real", "Assunto novo vai para a equipe, com resumo"]},
+    {"type": "cta", "title": "Menos anotação, **mais reunião marcada.**", "body": "Atende 24h, no número que você já usa. Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
