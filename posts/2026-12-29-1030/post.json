@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "IMOBILIÁRIAS", "title": "Quanto do seu dia vai **respondendo as mesmas perguntas** no WhatsApp?", "subtitle": "Valor, endereço, se ainda está disponível, se dá para visitar..."},
+    {"type": "lista", "title": "Faça a conta de **um dia comum**:", "items": ["\"Ainda está disponível?\"", "\"Qual o valor do condomínio?\"", "\"Onde fica o imóvel?\"", "\"Dá para visitar amanhã?\"", "Tudo isso no meio de uma visita ou de uma reunião"]},
+    {"type": "texto", "title": "Cada resposta parece rápida. **Somadas, viram horas.**", "body": "E o tempo que você passa digitando a mesma informação é tempo longe da visita, da negociação e do fechamento."},
+    {"type": "lista", "title": "Com o XCardon, **o WhatsApp responde por você**", "items": ["Responde só com as informações que você cadastrou", "Resposta em menos de 10 segundos, 24h", "Agenda a visita só nos horários livres", "Junta mensagens picadas numa resposta só", "Negociação e assunto novo vão para o corretor, com resumo"]},
+    {"type": "cta", "title": "Menos digitação, **mais tempo para visitar e fechar.**", "body": "Funciona no número que você já usa. Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
