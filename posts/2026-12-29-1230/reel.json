@@ -1,0 +1,34 @@
+{
+  "scenes": [
+    {
+      "type": "gancho",
+      "kicker": "BARBEARIAS",
+      "title": "Cliente de sempre no WhatsApp: **\"Tem horário amanhã?\"**",
+      "subtitle": "Veja o XCardon em ação."
+    },
+    {
+      "type": "conversa",
+      "title": "Cliente recorrente? **Reconhecido.**",
+      "messages": [
+        {"from": "cliente", "text": "E aí, tem horário amanhã à tarde?"},
+        {"from": "xcardon", "text": "Fala, Rafael! De novo o corte de sempre?"},
+        {"from": "cliente", "text": "Isso, o de sempre."},
+        {"from": "xcardon", "text": "Tenho 15h ou 17h livres. Qual fica melhor?"}
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "O que o XCardon **faz**",
+      "items": [
+        "Reconhece quem já é cliente",
+        "Oferece só horários livres",
+        "Remarca e cancela pelo WhatsApp"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp agendando **24h**, sem você largar a máquina.",
+      "body": "No número que você já usa. Sem fidelidade."
+    }
+  ]
+}
