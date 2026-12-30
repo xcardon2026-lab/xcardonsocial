@@ -1,0 +1,33 @@
+{
+  "scenes": [
+    {
+      "type": "gancho",
+      "kicker": "ESTÚDIOS",
+      "title": "Cliente perguntou algo que **você nunca cadastrou.**",
+      "subtitle": "Veja o que o XCardon faz."
+    },
+    {
+      "type": "conversa",
+      "title": "Não sabe? **Não inventa.**",
+      "messages": [
+        {"from": "cliente", "text": "Oi! Vocês fazem cobertura de tatuagem antiga?"},
+        {"from": "xcardon", "text": "Oi! Essa informação eu não tenho, então não vou chutar."},
+        {"from": "xcardon", "text": "Já passei para o tatuador com o resumo. Ele te responde por aqui."}
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "Assunto novo no WhatsApp:",
+      "items": [
+        "Responde só com o que você cadastrou",
+        "Não inventa preço nem serviço",
+        "Passa para a equipe com resumo"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp atendendo **24h**, sem você largar a sessão.",
+      "body": "No número que você já usa. Sem fidelidade."
+    }
+  ]
+}
