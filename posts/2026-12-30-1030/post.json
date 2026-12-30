@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "CLÍNICAS E CONSULTÓRIOS", "title": "Quanto custa o paciente que **ficou sem resposta**?", "subtitle": "Ele queria marcar para janeiro. Mandou mensagem às 21h."},
+    {"type": "lista", "title": "O caminho de quem **não foi respondido**:", "items": ["Pergunta o valor da consulta à noite", "Espera um pouco. Nada.", "Manda para outra clínica", "Marca lá, com quem respondeu primeiro", "Você só vê a mensagem no dia seguinte"]},
+    {"type": "texto", "title": "Não é só uma consulta. **É o paciente que podia voltar.**", "body": "Retorno, exames, indicação para a família. Tudo isso vai junto quando a mensagem fica sem resposta."},
+    {"type": "lista", "title": "Com o XCardon, **o WhatsApp responde na hora**", "items": ["24h, em menos de 10 segundos", "Só com os valores e horários que você cadastrou", "Agenda a consulta só nos horários livres", "Remarca e cancela pela própria conversa", "Assunto novo e desconto vão para a equipe, com resumo"]},
+    {"type": "cta", "title": "Janeiro começa **sem paciente esperando resposta.**", "body": "Funciona no número que você já usa. Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
