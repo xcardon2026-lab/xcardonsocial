@@ -1,0 +1,8 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "OFICINAS MECÂNICAS", "title": "Responder cliente no WhatsApp **custa extra?**", "subtitle": "A dúvida de quem pensa em colocar um atendente virtual na oficina."},
+    {"type": "lista", "title": "Como fica o **custo da Meta**", "items": ["Cliente chamou e o XCardon respondeu: **sem custo extra** da Meta", "Mensagens que a oficina inicia (campanhas, lembretes) seguem a tabela oficial do WhatsApp", "Do XCardon, só o plano mensal, sem fidelidade"]},
+    {"type": "texto", "title": "Enquanto você está **com a mão na graxa**", "body": "O XCardon responde preços e serviços que você cadastrou, agenda a revisão só nos horários livres e passa para o mecânico, com resumo, o que for assunto novo ou pedido de desconto."},
+    {"type": "cta", "title": "Oficina no serviço, **WhatsApp respondido.**", "body": "Essencial R$\u00a097, Profissional R$\u00a0197 ou Empresa R$\u00a0397 por mês. Sem fidelidade."}
+  ]
+}
