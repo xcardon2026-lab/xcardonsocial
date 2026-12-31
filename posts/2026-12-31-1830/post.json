@@ -1,0 +1,8 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "ACADEMIAS", "title": "Janeiro chegou: **onde ficam os dados** de quem quer se matricular?", "subtitle": "Nome, telefone, horário de treino. Tudo isso passa pelo seu WhatsApp."},
+    {"type": "lista", "title": "Como o XCardon **cuida disso**", "items": ["Usa a **API oficial** do WhatsApp Business, no número que a academia já usa", "Dados tratados **conforme a LGPD**", "Não precisa deixar celular nem computador ligado"]},
+    {"type": "texto", "title": "E o atendimento **não para**", "body": "Responde 24h, em menos de 10 segundos, só com os planos, horários e valores que você cadastrou. Agenda a aula experimental só nos horários livres e passa para a recepção, com resumo, o que for reclamação, desconto ou assunto novo."},
+    {"type": "cta", "title": "Ano novo, aluno novo, **WhatsApp em dia.**", "body": "Planos a partir de R$\u00a097 por mês, sem fidelidade."}
+  ]
+}
