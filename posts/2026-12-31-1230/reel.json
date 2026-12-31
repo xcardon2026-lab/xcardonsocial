@@ -1,0 +1,34 @@
+{
+  "scenes": [
+    {
+      "type": "gancho",
+      "kicker": "ESCRITÓRIOS",
+      "title": "Você estava em reunião. **A agenda se encheu sozinha.**",
+      "subtitle": "Veja o XCardon no WhatsApp do escritório."
+    },
+    {
+      "type": "conversa",
+      "title": "Pedido de reunião? **Agendado.**",
+      "messages": [
+        {"from": "cliente", "text": "Boa noite! Quero abrir minha empresa em janeiro. Dá para marcar uma conversa?"},
+        {"from": "xcardon", "text": "Boa noite! Claro. Tenho terça às 10h ou às 14h. Qual prefere?"},
+        {"from": "cliente", "text": "10h, por favor."},
+        {"from": "xcardon", "text": "Pronto! Reunião marcada para terça às 10h."}
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "No painel, **em tempo real:**",
+      "items": [
+        "Agendamentos feitos pelo WhatsApp",
+        "Conversas passadas para a equipe",
+        "Botão para ligar e desligar o atendente"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp atendendo **24h**, sem você sair da reunião.",
+      "body": "No número que você já usa. Sem fidelidade."
+    }
+  ]
+}
