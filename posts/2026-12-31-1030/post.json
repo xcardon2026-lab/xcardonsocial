@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "LOJAS", "title": "Quem responde primeiro **leva a venda.**", "subtitle": "Véspera de Ano Novo: o cliente manda a mesma pergunta para várias lojas."},
+    {"type": "lista", "title": "O que o cliente pergunta **para três lojas de uma vez**:", "items": ["Quanto custa?", "Abre até que horas hoje?", "Aceita Pix? Parcela no cartão?", "Onde fica a loja?"]},
+    {"type": "texto", "title": "Quem responde em segundos **ganha a visita.**", "body": "Quem responde horas depois encontra o cliente já resolvido. Ele foi comprar com quem atendeu primeiro."},
+    {"type": "lista", "title": "Com o XCardon, **sua loja responde na hora**", "items": ["24h, em menos de 10 segundos", "Só com os preços, horários e formas de pagamento que você cadastrou", "Junta as mensagens picadas numa resposta só", "Reclamação e desconto vão para a equipe, com resumo"]},
+    {"type": "cta", "title": "2027 começa **com o WhatsApp respondendo na hora.**", "body": "Funciona no número que você já usa. Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
