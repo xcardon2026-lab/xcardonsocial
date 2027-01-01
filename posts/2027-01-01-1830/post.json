@@ -1,0 +1,8 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "BARBEARIAS", "title": "“E se a IA **falar besteira** para o meu cliente?”", "subtitle": "A dúvida mais comum de quem pensa em colocar um atendente no WhatsApp da barbearia."},
+    {"type": "conversa", "title": "Quando ele **não sabe**, não chuta", "messages": [{"from": "cliente", "text": "Vocês fazem platinado?"}, {"from": "xcardon", "text": "Esse serviço eu não tenho cadastrado. Já passei sua pergunta para o barbeiro, ele te responde por aqui."}]},
+    {"type": "lista", "title": "Como o XCardon **responde**", "items": ["Só com os preços, horários e serviços **que você cadastrou**", "Não inventa preço nem serviço", "Assunto novo, desconto ou reclamação vão **para você, com resumo**"]},
+    {"type": "cta", "title": "Você na cadeira. **O WhatsApp respondendo certo.**", "body": "Planos a partir de R$\u00a097 por mês, sem fidelidade."}
+  ]
+}
