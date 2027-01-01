@@ -1,0 +1,34 @@
+{
+  "scenes": [
+    {
+      "type": "gancho",
+      "kicker": "IMOBILIÁRIAS",
+      "title": "Feriado. O interessado **desmarcou a visita** no WhatsApp.",
+      "subtitle": "Veja o XCardon atendendo a imobiliária."
+    },
+    {
+      "type": "conversa",
+      "title": "Cancelou? **O horário fica livre.**",
+      "messages": [
+        {"from": "cliente", "text": "Oi! Não vou conseguir ir na visita de sábado às 10h."},
+        {"from": "xcardon", "text": "Sem problema! Cancelei sua visita de sábado às 10h."},
+        {"from": "xcardon", "text": "Se quiser outro dia, tenho segunda às 17h ou terça às 9h."},
+        {"from": "cliente", "text": "Depois eu vejo, obrigado!"}
+      ]
+    },
+    {
+      "type": "lista",
+      "title": "No automático, **sem o corretor parar:**",
+      "items": [
+        "Cancela e remarca pelo WhatsApp",
+        "Oferece só os horários livres",
+        "Agendamentos no painel, em tempo real"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Seu WhatsApp atendendo **24h**, até no feriado.",
+      "body": "No número que você já usa. Sem fidelidade."
+    }
+  ]
+}
