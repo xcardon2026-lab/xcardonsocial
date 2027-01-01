@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "capa", "kicker": "PET SHOPS", "title": "2027: o que dá para **tirar das suas mãos** no WhatsApp", "subtitle": "Ano novo, mesma cena: você dando banho e o celular apitando sem parar."},
+    {"type": "lista", "title": "Pode ir **para o automático**:", "items": ["Preço do banho e da tosa", "Horário de funcionamento e endereço", "Agendar só nos horários livres", "Remarcar e cancelar", "Reconhecer o tutor que já é cliente"]},
+    {"type": "lista", "title": "Continua **com a sua equipe**:", "items": ["Reclamação", "Pedido de desconto", "Assunto que você nunca cadastrou"]},
+    {"type": "texto", "title": "E a equipe recebe **já com o resumo.**", "body": "Ninguém precisa perguntar tudo de novo para o tutor.\n\nO XCardon responde só com o que você cadastrou. O que não sabe, passa para uma pessoa."},
+    {"type": "cta", "title": "Você cuida do pet. **O WhatsApp cuida do resto.**", "body": "Funciona no número que você já usa. Planos a partir de R$ 97/mês, sem fidelidade. Teste no xcardon.com.br"}
+  ]
+}
